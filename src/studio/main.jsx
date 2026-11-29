@@ -138,9 +138,9 @@ function App() {
     catch (e) { setConnectionMessage(e.message); }
     finally { setChecking(false); }
   }
-  async function setPreferences(mode, visual) {
+  async function setPreferences(mode, visual, chatModel = snapshot?.chatModel || 'opencode') {
     if (busy) return;
-    try { await act('/preferences', { revision: c.revision, interaction_mode: mode, visual_enabled: visual }); }
+    try { await act('/preferences', { revision: c.revision, interaction_mode: mode, visual_enabled: visual, chat_model: chatModel }); }
     catch { /* Displayed by act; retain the server's actual settings. */ }
   }
   async function downloadSetup(kind = 'setup') {
@@ -224,6 +224,8 @@ function App() {
           </div>
         </div>
         <div className="chat-composer"><Composer value={message} onChange={setMessage} onSend={() => send()} busy={busy || !connected || !snapshot} selected={selected} onImport={importModel} inputRef={input}
+          chatModel={snapshot?.chatModel || 'opencode'} chatModels={snapshot?.chatModels || []}
+          onModelChange={model => setPreferences(model === 'qwen-mechanical' ? 'guided' : c?.interactionMode || 'guided', model === 'qwen-mechanical' ? false : !!c?.visualAssistance?.enabled, model)}
           mode={c?.interactionMode || 'guided'} visualEnabled={!!c?.visualAssistance?.enabled}
           onModeChange={mode => setPreferences(mode, !!c?.visualAssistance?.enabled)}
           onVisualChange={visual => setPreferences(c?.interactionMode || 'guided', visual)}/></div>
@@ -237,7 +239,7 @@ function App() {
     {dialog && <div className="modal-backdrop" onClick={() => setDialog(null)}><div className="studio-dialog" role="dialog" aria-modal="true" aria-label={dialog === 'commands' ? 'Commands' : dialog === 'clear' ? 'New conversation' : dialog === 'settings' ? 'Settings' : 'About Simulation Studio'} onClick={e => e.stopPropagation()}><LayoutPanelHeader icon={dialog === 'commands' ? 'command' : 'settings'} title={dialog === 'commands' ? 'Commands' : dialog === 'clear' ? 'New conversation' : dialog === 'settings' ? 'Settings' : 'Simulation Studio'} onClose={() => setDialog(null)}/><div className="dialog-content">
       {dialog === 'commands' && <div className="command-list">{[['importFile', 'Import CAD model', importModel], ['folder', 'Open saved models', () => { setPanel('files'); setDialog(null); }], ['viewFrame', 'Fit model to view', () => { viewport.current?.fit(); setDialog(null); }], ['clipboardCheckmark', 'Review simulation setup', () => { setPanel('setup'); setDialog(null); }], ['beaker', 'View results', () => { setPanel('results'); setDialog(null); }], ['code', 'Review generated Python', () => { setPanel('code'); setDialog(null); }]].map(([icon, text, action]) => <button key={text} onClick={action}><Icon name={icon} width={20}/>{text}<Icon name="arrowShortRight" width={16}/></button>)}</div>}
       {dialog === 'clear' && <><h2>Start a new conversation?</h2><p>Your CAD model, saved conditions, and run records will stay in this workspace.</p><div className="dialog-actions"><button onClick={() => setDialog(null)}>Keep conversation</button><button className="confirm-button" disabled={busy} onClick={async () => { try { await act('/clear', {}); setDialog(null); setMessage(''); } catch {} }}>New conversation</button></div></>}
-      {dialog === 'settings' && <><div className="settings-row"><span>Appearance</span><div className="segmented"><button className={theme === 'light' ? 'active' : ''} onClick={() => setTheme('light')}>Light</button><button className={theme === 'dark' ? 'active' : ''} onClick={() => setTheme('dark')}>Dark</button></div></div><div className="settings-row"><span>Workspace split</span><button onClick={() => setSplit(50)}>Reset to 50 / 50</button></div><div className="settings-row"><span>Ansys worker</span><button disabled={checking} onClick={checkConnection}>{checking ? 'Checking…' : 'Check connection'}</button></div>{connectionMessage && <div className="connection-result"><MarkdownText>{connectionMessage}</MarkdownText></div>}<p className="muted">The assistant uses the model configured in OpenCode. Analyses run on your remote computer.</p></>}
+      {dialog === 'settings' && <><div className="settings-row"><span>Appearance</span><div className="segmented"><button className={theme === 'light' ? 'active' : ''} onClick={() => setTheme('light')}>Light</button><button className={theme === 'dark' ? 'active' : ''} onClick={() => setTheme('dark')}>Dark</button></div></div><div className="settings-row"><span>Workspace split</span><button onClick={() => setSplit(50)}>Reset to 50 / 50</button></div><div className="settings-row"><span>Ansys worker</span><button disabled={checking} onClick={checkConnection}>{checking ? 'Checking…' : 'Check connection'}</button></div>{connectionMessage && <div className="connection-result"><MarkdownText>{connectionMessage}</MarkdownText></div>}<p className="muted">Choose Sol or our trained Qwen in the chat toolbar. Qwen runs locally on the host and supports guided Mechanical setup using CAD geometry. Sol also supports Fluent and visual assistance.</p></>}
       {dialog === 'about' && <><div className="about-brand"><div className="app-mark"><Icon name="model" width={28}/></div><h2>Simulation Studio</h2></div><p>A shared CAD workspace for setting up and reviewing Ansys simulations with an AI assistant.</p><p className="muted">Interface components adapted from Zoo Design Studio. Copyright © 2023 The Zoo Authors. MIT licensed. Inter font: SIL Open Font License.</p><details><summary>Third-party notices</summary><pre className="license-text">{licenseText}{'\n\nInter font\n\n'}{fontLicense}</pre></details><a href="https://github.com/KittyCAD/modeling-app" target="_blank" rel="noreferrer">Zoo Design Studio source ↗</a></>}
     </div></div></div>}
   </div>;

@@ -51,6 +51,7 @@ class Preferences(BaseModel):
     revision: int
     interaction_mode: Literal['guided', 'autonomous']
     visual_enabled: bool
+    chat_model: Literal['opencode', 'qwen-mechanical'] | None = None
 
 class ViewportResponse(BaseModel):
     model_config = ConfigDict(extra='forbid')
@@ -86,6 +87,7 @@ def install_studio(server, service, chat_model=None):
 
     def snapshot(sid):
         from .mechanical_export import export_options
+        from .chat_models import choices
         with service.lock:
             s = existing(sid)
             context = service.context(sid)
@@ -119,6 +121,7 @@ def install_studio(server, service, chat_model=None):
                         if url:
                             downloads.append({'url': url, 'label': label, 'filename': Path(s.result[key]).name})
             return {'context': context, 'viewer': viewer, 'messages': messages,
+                    'chatModel': s.chat_model, 'chatModels': choices(),
                     'busy': s.busy or s.running or sid in active, 'proposalToken': proposal_token(s),
                     'status': statuses.get(sid, 'Thinking…') if sid in active else (
                         'Creating fluid geometry…' if s.domain_building else 'Exporting Mechanical setup…' if s.exporting else 'Running Ansys…' if s.running else 'Review proposal' if s.pending_confirmation else 'Ready'),

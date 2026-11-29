@@ -247,3 +247,6 @@ label.composer-mode {display:inline-flex;align-items:center;border:1px solid var
 .message-context { margin-top: .6rem; font-size: .8rem; }
 .message-context summary { cursor: pointer; opacity: .8; padding: .2rem 0; }
 .message-context[open] { border-top: 1px solid #73737344; padding-top: .35rem; }
+
+.model-choice-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.model-choice-note { color: var(--text-3, #999); font-size: 11px; }

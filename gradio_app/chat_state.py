@@ -35,6 +35,7 @@ class CADSession:
     exporting: bool = False
     error: str | None = None
     provider_session: str | None = None
+    chat_model: str = 'opencode'
     program_attempts: list = field(default_factory=list)
     gravity_loads: list = field(default_factory=list)
     pending_confirmation: dict | None = None
@@ -43,6 +44,7 @@ class CADSession:
     visual_enabled: bool = False
     visual_frame: dict | None = None
     turn_lock: object = field(default_factory=Lock)
+    tool_condition_handles: dict = field(default_factory=dict)
 
 
 class ChatWorkspace:
@@ -56,7 +58,7 @@ class ChatWorkspace:
         from .visual import VisualBridge
         self.visual = VisualBridge(self)
 
-    def preferences(self, sid, revision, interaction_mode, visual_enabled):
+    def preferences(self, sid, revision, interaction_mode, visual_enabled, chat_model=None):
         with self.lock:
             s = self.existing(sid)
             if s.busy or s.running or s.turn_lock.locked():
@@ -65,9 +67,14 @@ class ChatWorkspace:
                 raise ValueError('The workspace changed. Try changing the setting again.')
             if interaction_mode not in ('guided', 'autonomous') or not isinstance(visual_enabled, bool):
                 raise ValueError('Choose Guided or Autonomous mode and a visual assistance setting.')
-            if (s.interaction_mode, s.visual_enabled) == (interaction_mode, visual_enabled):
+            from .chat_models import validate_selection
+            chat_model = chat_model or s.chat_model
+            validate_selection(chat_model, self.context(sid), interaction_mode, visual_enabled)
+            if (s.interaction_mode, s.visual_enabled, s.chat_model) == (interaction_mode, visual_enabled, chat_model):
                 return
+            cancelled_proposal = s.pending_confirmation is not None and s.chat_model != chat_model
             s.interaction_mode, s.visual_enabled = interaction_mode, visual_enabled
+            s.chat_model = chat_model
             s.pending_confirmation = None
             s.awaiting_selection = False
             s.selection_event = None
@@ -75,6 +82,8 @@ class ChatWorkspace:
             s.provider_session = None
             s.question = None
             s.revision += 1
+            if cancelled_proposal:
+                self.add_message(sid, 'assistant', 'The assistant model changed. The previous unconfirmed proposal was cleared; your saved setup is unchanged.')
 
     def session(self, session_id):
         if not isinstance(session_id, str) or len(session_id) != 32:
