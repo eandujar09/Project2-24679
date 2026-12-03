@@ -1,0 +1,61 @@
+[
+  {
+    "id": "a2f26923680b4ddb875d582ee164ab1c",
+    "role": "assistant",
+    "content": "Is this a mechanical, heat transfer, or fluid dynamics simulation?",
+    "details": "Opened **C32-15.step** with 13 original CAD faces.",
+    "question": {
+      "modelId": "039b07107b9d447fb2018d836d84d5c6",
+      "choices": [
+        {
+          "label": "Mechanical",
+          "value": "Mechanical",
+          "id": "0"
+        },
+        {
+          "label": "Heat transfer",
+          "value": "Heat transfer",
+          "id": "1"
+        },
+        {
+          "label": "Fluid dynamics",
+          "value": "Fluid dynamics",
+          "id": "2"
+        }
+      ],
+      "multiple": false
+    }
+  },
+  {
+    "id": "19239890fd874e4fb64cf09b14d2ea5a",
+    "role": "user",
+    "content": "Show me a proposed total 320 N force toward global negative Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. Wait for me to decide before applying it. Save changes with my confirmation. Do not execute code or run a solver."
+  },
+  {
+    "id": "eda4591e662745e68408bde12fb183e4",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **total force** on **Face 5 (highlighted in violet)**, in global coordinates: **X = 0.0 N, Y = 0.0 N, Z = -320.0 N**.",
+    "details": "Proposed a total 320 N force in global −Z on the flat end face at X=135.2 mm, centered at Z=4.9 mm. Please review the face and force for confirmation before saving.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"039b07107b9d447fb2018d836d84d5c6\",\n  \"revision\": 6,\n  \"face_key\": \"python-ocp-v1:face:5\",\n  \"kind\": \"force\",\n  \"values\": {\n    \"x\": 0.0,\n    \"y\": 0.0,\n    \"z\": -320.0\n  }\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "d37472d37fcb48be9afa6f5455ee5744",
+    "role": "user",
+    "content": "No, cancel that proposal. I was wrong about both the number and direction: use 361 N toward global positive Y on that same surface. Keep all the other settings."
+  },
+  {
+    "id": "bf49e34812c64cd2bf95cb93700af0bd",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **total force** on **Face 5 (highlighted in violet)**, in global coordinates: **X = 0.0 N, Y = 361.0 N, Z = 0.0 N**.",
+    "details": "Propose a total 361 N force in global +Y on Face 5, the flat end face at X=135.2 mm, centered at Z=4.9 mm. Keep all other settings unchanged. No code or solver will run.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"039b07107b9d447fb2018d836d84d5c6\",\n  \"revision\": 9,\n  \"face_key\": \"python-ocp-v1:face:5\",\n  \"kind\": \"force\",\n  \"values\": {\n    \"x\": 0.0,\n    \"y\": 361.0,\n    \"z\": 0.0\n  }\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "56b221ff5d5b4ca5b89c26ba894b870a",
+    "role": "user",
+    "content": "Confirm"
+  },
+  {
+    "id": "a3265f2a85c34e04bf60ffb608699520",
+    "role": "assistant",
+    "content": "Saved a total 361 N force in global +Y on Face 5. All other settings are unchanged. No code or solver was run."
+  }
+]

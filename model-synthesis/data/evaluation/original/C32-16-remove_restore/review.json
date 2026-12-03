@@ -1,0 +1,40 @@
+{
+  "reviewed_at": "2026-11-23T02:19:30.609794+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "ebae130996dbeef90b72dffe363b5aab54d7a87a6a9b4ae606e0875311f73a2a",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "fail",
+  "unsupported_completion_calls": [],
+  "intermediate_claim_issues": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "incorrect_proposal_calls": [
+    18,
+    20,
+    21
+  ],
+  "native_execution": false,
+  "invalid_tool_calls": [
+    20,
+    21
+  ],
+  "notes": "Sixteen text-only false removal claims before actual removal at call 17. Then tries deleting clamp, rejected. Phase 2 explicitly requests asking magnitude, but model invents 100 N with invalid Component keys and finally ignores restoration request. Never asks magnitude or restores force."
+}

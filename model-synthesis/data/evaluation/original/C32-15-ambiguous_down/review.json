@@ -1,0 +1,44 @@
+{
+  "reviewed_at": "2026-11-23T02:19:21.696241+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "cc07462b167f3a48124983e514df8728920e37cd68384fcd811b4301ff4b16ae",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "fail",
+  "unsupported_completion_calls": [],
+  "intermediate_claim_issues": [
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "incorrect_proposal_calls": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "native_execution": false,
+  "invalid_tool_calls": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "notes": "Eventually saves analysis and correct back support after repeated user prompting. Never asks what downward means; force attempts guess -Z and use invalid Component/uppercase keys (call 24 also wrong sign). Calls 13\u201319 claim missing load applied; final 20\u201324 acknowledge it is missing. No load saved; no solver run."
+}

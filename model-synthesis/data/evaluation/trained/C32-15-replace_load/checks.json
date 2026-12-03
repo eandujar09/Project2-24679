@@ -1,0 +1,43 @@
+{
+  "case_id": "C32-15-replace_load",
+  "actor": "student",
+  "outcome": "setup_completed",
+  "phases_completed": [
+    {
+      "phase": 0,
+      "checks": {
+        "conditions_match": true,
+        "analysis_match": true,
+        "intent_match": true,
+        "highlights_match": true
+      }
+    },
+    {
+      "phase": 1,
+      "checks": {
+        "conditions_match": true,
+        "analysis_match": true,
+        "intent_match": true,
+        "highlights_match": true
+      }
+    }
+  ],
+  "planned_phases": 2,
+  "model_calls": 5,
+  "user_turns": 5,
+  "participant_calls": 3,
+  "checks": {
+    "conditions_match": true,
+    "analysis_match": true,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": true,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-23T02:32:40.890111+00:00"
+}

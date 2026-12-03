@@ -1,0 +1,857 @@
+[
+  {
+    "id": "B01",
+    "sha256": "23f5b4ad41001d02203eea0ab6bd997994fc0750adf2bfb7f45eba5f98c93668",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/01-B01.step",
+    "panel": 1,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      80.0,
+      30.0,
+      60.0
+    ]
+  },
+  {
+    "id": "B02",
+    "sha256": "96c6c7d68efdbe56a3f93035ae43eb461948764b91f47aca28ec785cdab017ae",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/02-B02.step",
+    "panel": 2,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      65.0,
+      25.0,
+      50.0
+    ]
+  },
+  {
+    "id": "B03",
+    "sha256": "97f758e2ac7a1f5f691f8b1c01e9795abeacc4a18fd1f7e9552cdc9f732c7c40",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/03-B03.step",
+    "panel": 3,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      100.0,
+      35.0,
+      65.0
+    ]
+  },
+  {
+    "id": "B04",
+    "sha256": "f2fdb97e7ab98e1aa356b7fbb8b8ca2d552895a0b6ab929e93316bf666a2ea25",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/04-B04.step",
+    "panel": 4,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      70.0,
+      30.0,
+      80.0
+    ]
+  },
+  {
+    "id": "B05",
+    "sha256": "6a3e15810e81492f7d278a404b06e4b5085b1d672cd37f0334246b61a80da324",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/05-B05.step",
+    "panel": 5,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      90.0,
+      45.0,
+      55.0
+    ]
+  },
+  {
+    "id": "B06",
+    "sha256": "f4e036a88bdff6d2b9e67bc2acc7276e6bc0c2a1554900753de0a8bf1e031465",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/06-B06.step",
+    "panel": 6,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      60.0,
+      20.0,
+      50.0
+    ]
+  },
+  {
+    "id": "B07",
+    "sha256": "40941ad3ec1de537590a1b0ba9323553bee4f66a61699e841ab281028db80a1a",
+    "family": "filleted_l",
+    "split": "validation",
+    "path": "cad/07-B07.step",
+    "panel": 7,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      110.0,
+      30.0,
+      70.0
+    ]
+  },
+  {
+    "id": "B08",
+    "sha256": "00629866e27f33f3b83fed9b3e3de0e61c1dbecb074130024187685c2c578e36",
+    "family": "filleted_l",
+    "split": "validation",
+    "path": "cad/08-B08.step",
+    "panel": 8,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      75.0,
+      40.0,
+      65.0
+    ]
+  },
+  {
+    "id": "C32-01",
+    "sha256": "6ace6dd5d73fae086bb5ec0ac8ced0fd314a36f252125e2224b3ae0fe670a2c7",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/09-C32-01.step",
+    "panel": 9,
+    "latest_matrix": true,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      105.8,
+      34.4,
+      75.6
+    ]
+  },
+  {
+    "id": "C32-02",
+    "sha256": "ef155fe47d565cdc6b8c1007e00422c99eb04d42299fb33ce1d8255ebf848dff",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/10-C32-02.step",
+    "panel": 10,
+    "latest_matrix": true,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      107.9,
+      35.1,
+      76.9
+    ]
+  },
+  {
+    "id": "C32-09",
+    "sha256": "46d9e51665acfa145f56cc9c40284ef6e4ff876da0d4a50ca89ba09d5a7d6110",
+    "family": "filleted_l",
+    "split": "validation",
+    "path": "cad/11-C32-09.step",
+    "panel": 11,
+    "latest_matrix": true,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      122.6,
+      40.0,
+      86.0
+    ]
+  },
+  {
+    "id": "C32-13",
+    "sha256": "ed4395b0c818b9f7a92c7f964741ca14c2eb9619d88aeee893a300e023802df2",
+    "family": "filleted_l",
+    "split": "evaluation",
+    "path": "evaluation/cad/C32-13.step",
+    "panel": 12,
+    "latest_matrix": true,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      131.0,
+      42.8,
+      91.2
+    ]
+  },
+  {
+    "id": "D11",
+    "sha256": "dba90e08eeb579de9a69fb2c9c12178d818f6ba844b1b82753ec4cc8f77853a0",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/13-D11.step",
+    "panel": 13,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "D12",
+    "sha256": "9cf8614607817996ca965bc2dc531837de6285c4637a19e989fc0ea38948f0e1",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/14-D12.step",
+    "panel": 14,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      84.0,
+      36.0,
+      70.0
+    ]
+  },
+  {
+    "id": "G11",
+    "sha256": "088840698792f0e1549da301d61ddc767c839e07262f50c015b857e3074ef549",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/15-G11.step",
+    "panel": 15,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      56.0,
+      24.0,
+      90.0
+    ]
+  },
+  {
+    "id": "G12",
+    "sha256": "3103e56fefed9c2cab60250dc17c3c50875dd47845dbff7e8f3f11c2204e3677",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/16-G12.step",
+    "panel": 16,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      108.0,
+      22.0,
+      52.0
+    ]
+  },
+  {
+    "id": "G13",
+    "sha256": "0adbc77df07b3eceb5e2b4487035617aeeda9c13a46fc2ab99d9d71ab83d4f8b",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/17-G13.step",
+    "panel": 17,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      64.0,
+      48.0,
+      52.0
+    ]
+  },
+  {
+    "id": "P11",
+    "sha256": "e169d9f6db35fff2676646633edbff653999ae19c158edc6e21b18afbf2aa308",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/18-P11.step",
+    "panel": 18,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "P12",
+    "sha256": "8ca46e086d6c886c4940688e4f5291ee9089b059f36468b2a2fcd6ac56799b0e",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/19-P12.step",
+    "panel": 19,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  },
+  {
+    "id": "R11",
+    "sha256": "74dd7dd23ed81dde99cd3943de98cbf790f0ffa9b38af0c92f9c17350ba2f0f1",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/20-R11.step",
+    "panel": 20,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "R12",
+    "sha256": "70a7c2904ef7c4de9e44f1af91d6e8baf3af817d10bed7ce69ad163b4953d85e",
+    "family": "filleted_l",
+    "split": "train",
+    "path": "cad/21-R12.step",
+    "panel": 21,
+    "latest_matrix": false,
+    "family_label": "Filleted L",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  },
+  {
+    "id": "C32-05",
+    "sha256": "29b654652ac55bc163401a170f67a07c1fe093e4d0e57cd0da94f851dfa8705f",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/22-C32-05.step",
+    "panel": 22,
+    "latest_matrix": true,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      114.2,
+      37.2,
+      80.8
+    ]
+  },
+  {
+    "id": "C32-06",
+    "sha256": "1f6acf8899a6e8d60a50db7a8e020241e03914c43c08ff5606b391d5c2e2a637",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/23-C32-06.step",
+    "panel": 23,
+    "latest_matrix": true,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      116.3,
+      37.9,
+      82.1
+    ]
+  },
+  {
+    "id": "C32-11",
+    "sha256": "91cacd4b1c8aeb3a77ea8c2a11fa219b124ba5586c6339b9c4b758673506218e",
+    "family": "gusseted_l",
+    "split": "validation",
+    "path": "cad/24-C32-11.step",
+    "panel": 24,
+    "latest_matrix": true,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      126.8,
+      41.4,
+      88.6
+    ]
+  },
+  {
+    "id": "C32-15",
+    "sha256": "9928a57161c4a24e77af86ae996d408a10f4f0e58d5b073fe0e9e9602420516d",
+    "family": "gusseted_l",
+    "split": "evaluation",
+    "path": "evaluation/cad/C32-15.step",
+    "panel": 25,
+    "latest_matrix": true,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      135.2,
+      44.2,
+      93.8
+    ]
+  },
+  {
+    "id": "D31",
+    "sha256": "6dd4105616839cfc448a6f4c3ad301bfce5e6220bacf08c6e0d2ca42aa26f0ac",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/26-D31.step",
+    "panel": 26,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "D32",
+    "sha256": "29a7f315b560ede9876c798519bde38c6532c56e63fb5134c80bd9ade60bbc4f",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/27-D32.step",
+    "panel": 27,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      84.0,
+      36.0,
+      70.0
+    ]
+  },
+  {
+    "id": "G31",
+    "sha256": "124d7fd9272402a21b4283b2f92ee7317918298a0ac5c7c0c22e0d01353bb542",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/28-G31.step",
+    "panel": 28,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      56.0,
+      24.0,
+      90.0
+    ]
+  },
+  {
+    "id": "G32",
+    "sha256": "182062a0c92a391cf9fc5a3d1c6dcad6136935a305fd668d44cc0af8ac3bad2c",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/29-G32.step",
+    "panel": 29,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      108.0,
+      22.0,
+      52.0
+    ]
+  },
+  {
+    "id": "G33",
+    "sha256": "ad1ad15fba541e03e104fe055dd5505ad49fdb75fe6143ade24bc84a481d30e2",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/30-G33.step",
+    "panel": 30,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      64.0,
+      48.0,
+      52.0
+    ]
+  },
+  {
+    "id": "P31",
+    "sha256": "0ba58e571467ad8214f009be551f7df2e43ab648a80457fc8ecc37597d19ed69",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/31-P31.step",
+    "panel": 31,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "P32",
+    "sha256": "9f9cf2657b87b18329b11ddcf156cdfdd3cf717a96b46710aa1aa9c4ac09212c",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/32-P32.step",
+    "panel": 32,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  },
+  {
+    "id": "R31",
+    "sha256": "b5e9c76855b0754bd92b60a5d8d6f30441c3563cedfab1167ddb142a7cd9997c",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/33-R31.step",
+    "panel": 33,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "R32",
+    "sha256": "3b93355d3e5542d3f9cb2d18bec765881ef5285ad125bf66228ca36085ab0887",
+    "family": "gusseted_l",
+    "split": "train",
+    "path": "cad/34-R32.step",
+    "panel": 34,
+    "latest_matrix": false,
+    "family_label": "Gusseted L",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  },
+  {
+    "id": "C32-03",
+    "sha256": "8921a887ce706e6752a5850f8c7b220ce4c9e62097b7015cd36043cc790cedfd",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/35-C32-03.step",
+    "panel": 35,
+    "latest_matrix": true,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      110.0,
+      35.8,
+      78.2
+    ]
+  },
+  {
+    "id": "C32-04",
+    "sha256": "bc58b318f3012c16894675e29c0a4b3c1ede46caeb084fdbb9cd7f3686d834c6",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/36-C32-04.step",
+    "panel": 36,
+    "latest_matrix": true,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      112.1,
+      36.5,
+      79.5
+    ]
+  },
+  {
+    "id": "C32-10",
+    "sha256": "d521f3d96f45bee60ce3a701723de132956e8ae3fe2c41173b675adf890ad254",
+    "family": "perforated_l",
+    "split": "validation",
+    "path": "cad/37-C32-10.step",
+    "panel": 37,
+    "latest_matrix": true,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      124.7,
+      40.7,
+      87.3
+    ]
+  },
+  {
+    "id": "C32-14",
+    "sha256": "2b70812fc1d5b9acfb2ae3a06c13bab8195df6de12a3165bbcc659ca587be00e",
+    "family": "perforated_l",
+    "split": "evaluation",
+    "path": "evaluation/cad/C32-14.step",
+    "panel": 38,
+    "latest_matrix": true,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      133.1,
+      43.5,
+      92.5
+    ]
+  },
+  {
+    "id": "D21",
+    "sha256": "13e8bb5b16d810b2b787ae79ad33ee1be1baf001a008d7fe193450f4e6f75ae9",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/39-D21.step",
+    "panel": 39,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "D22",
+    "sha256": "33c62d19c8c6c194a09418dec5f1f6600d3ebdcb70285655ebd23783c70aecbc",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/40-D22.step",
+    "panel": 40,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      84.0,
+      36.0,
+      70.0
+    ]
+  },
+  {
+    "id": "G21",
+    "sha256": "2b8c752b13b1fca77b96d50c4da753970c85b9ec7236814cc32d0ab1c870571d",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/41-G21.step",
+    "panel": 41,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      56.0,
+      24.0,
+      90.0
+    ]
+  },
+  {
+    "id": "G22",
+    "sha256": "43bc88f7d38d3aa13a270aee18992507d501d9b13232aaf2b3a7a92b54f68a81",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/42-G22.step",
+    "panel": 42,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      108.0,
+      22.0,
+      52.0
+    ]
+  },
+  {
+    "id": "G23",
+    "sha256": "2e6612e648ab1cbff703299a5208a8668dee7985ad955f5c9a0fbdf6703fb653",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/43-G23.step",
+    "panel": 43,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      64.0,
+      48.0,
+      52.0
+    ]
+  },
+  {
+    "id": "P21",
+    "sha256": "fc7702f1ac609b851ae136dae3e56d3881c3e658f03c6f4db82f32eb2b11862d",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/44-P21.step",
+    "panel": 44,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "P22",
+    "sha256": "323c2ce29290aeb102aed64ae3e2a34b9144c480752f8ab8941ed0fe7e6270ec",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/45-P22.step",
+    "panel": 45,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  },
+  {
+    "id": "R21",
+    "sha256": "7ba675a72b88a91552797d5587dc08539249a4d4c1b4893bf2b67f4a0c9941c2",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/46-R21.step",
+    "panel": 46,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "R22",
+    "sha256": "4f3b486a9708fb9d15868bf90a129aaccddb9725ea3b733948711e3656201cff",
+    "family": "perforated_l",
+    "split": "train",
+    "path": "cad/47-R22.step",
+    "panel": 47,
+    "latest_matrix": false,
+    "family_label": "Perforated L",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  },
+  {
+    "id": "C32-07",
+    "sha256": "f477f31e2efe8ac233d693e2bbb26948dd45e49c31fff03d94a58c732476894b",
+    "family": "u_bracket",
+    "split": "train",
+    "path": "cad/48-C32-07.step",
+    "panel": 48,
+    "latest_matrix": true,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      118.4,
+      38.6,
+      83.4
+    ]
+  },
+  {
+    "id": "C32-08",
+    "sha256": "515af6059c3a80e2f3ad1c6fc54090da9082c611ebdc1824fc49dc1d275a14d5",
+    "family": "u_bracket",
+    "split": "train",
+    "path": "cad/49-C32-08.step",
+    "panel": 49,
+    "latest_matrix": true,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      120.5,
+      39.3,
+      84.7
+    ]
+  },
+  {
+    "id": "C32-12",
+    "sha256": "ddb9b61dfef7c61ec079606cb5f1626729d3f9ebf97bf2f510974b0704f31921",
+    "family": "u_bracket",
+    "split": "validation",
+    "path": "cad/50-C32-12.step",
+    "panel": 50,
+    "latest_matrix": true,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      128.9,
+      42.1,
+      89.9
+    ]
+  },
+  {
+    "id": "C32-16",
+    "sha256": "2ce72232c37c648d320d74e9d1f77876bf2d7ea6281a542e934628f4bd68b423",
+    "family": "u_bracket",
+    "split": "evaluation",
+    "path": "evaluation/cad/C32-16.step",
+    "panel": 51,
+    "latest_matrix": true,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      137.3,
+      44.9,
+      95.1
+    ]
+  },
+  {
+    "id": "D41",
+    "sha256": "4263522c44f479656ad4613786c15dfc7ebcec9376b062c9a5e409f7a3f638bb",
+    "family": "u_bracket",
+    "split": "validation",
+    "path": "cad/52-D41.step",
+    "panel": 52,
+    "latest_matrix": false,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "D42",
+    "sha256": "717d9295250518a72f9a0addb30921a611ba3bb55c1497be8ab8e3ef419b95e3",
+    "family": "u_bracket",
+    "split": "validation",
+    "path": "cad/53-D42.step",
+    "panel": 53,
+    "latest_matrix": false,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      84.0,
+      36.0,
+      70.0
+    ]
+  },
+  {
+    "id": "P41",
+    "sha256": "66624cf3cf89c7d07d51fbffdf8924a829ba153298d97cd614ad80ff86e108a1",
+    "family": "u_bracket",
+    "split": "validation",
+    "path": "cad/54-P41.step",
+    "panel": 54,
+    "latest_matrix": false,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "P42",
+    "sha256": "be5cca0b2aea7f49823c2ec55b77c4b41277b7d437d3d6e332f54e5c54d12b50",
+    "family": "u_bracket",
+    "split": "validation",
+    "path": "cad/55-P42.step",
+    "panel": 55,
+    "latest_matrix": false,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  },
+  {
+    "id": "R41",
+    "sha256": "a201242bc7f5b97a6d19ec3e10665e9f834bbc8ed9be8d835e304324c6a09b9e",
+    "family": "u_bracket",
+    "split": "validation",
+    "path": "cad/56-R41.step",
+    "panel": 56,
+    "latest_matrix": false,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      72.0,
+      28.0,
+      60.0
+    ]
+  },
+  {
+    "id": "R42",
+    "sha256": "7571ea49bb39197e4bf15b7e7ac2fede31b2948f5976ee7bae2813ea878ebf33",
+    "family": "u_bracket",
+    "split": "validation",
+    "path": "cad/57-R42.step",
+    "panel": 57,
+    "latest_matrix": false,
+    "family_label": "U bracket",
+    "dimensions_mm": [
+      60.0,
+      28.0,
+      72.0
+    ]
+  }
+]

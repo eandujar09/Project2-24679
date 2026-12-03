@@ -1,0 +1,71 @@
+[
+  {
+    "id": "634f0feec2034da5b79147308fd0e797",
+    "role": "assistant",
+    "content": "Is this a mechanical, heat transfer, or fluid dynamics simulation?",
+    "details": "Opened **C32-13.step** with 9 original CAD faces.",
+    "question": {
+      "modelId": "51d5c4021e0a418798f052a7c4bba466",
+      "choices": [
+        {
+          "label": "Mechanical",
+          "value": "Mechanical",
+          "id": "0"
+        },
+        {
+          "label": "Heat transfer",
+          "value": "Heat transfer",
+          "id": "1"
+        },
+        {
+          "label": "Fluid dynamics",
+          "value": "Fluid dynamics",
+          "id": "2"
+        }
+      ],
+      "multiple": false
+    }
+  },
+  {
+    "id": "a89563e4ac6c4c328f7fbb94b2be5ef1",
+    "role": "user",
+    "content": "Can we swap the end force for an inward pressure of 0.339 megapascals? That should be the only load; keep the mounting and mesh. Save changes with my confirmation. Do not execute code or run a solver."
+  },
+  {
+    "id": "ad39f3f7b9fd4c3d8628962899454286",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **0.339 MPa pressure** on **Face 5 (highlighted in violet)** (positive = inward, negative = outward).",
+    "details": "Propose replacing the end force with an inward pressure of 0.339 MPa on the same face. Keep the mounting and 5 mm mesh unchanged. No code execution or solver run.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"51d5c4021e0a418798f052a7c4bba466\",\n  \"revision\": 7,\n  \"face_key\": \"python-ocp-v1:face:5\",\n  \"kind\": \"pressure\",\n  \"values\": {\n    \"magnitude\": 0.339\n  },\n  \"record_id\": \"1b37dd4f-8852-44a1-ad1d-9942bbfb29d5\"\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "6241af1655b941c3b542bf28faa42668",
+    "role": "user",
+    "content": "Confirm"
+  },
+  {
+    "id": "abebd0c6809e42ac8899f9fa569579ff",
+    "role": "assistant",
+    "content": "Saved: the end force is replaced by 0.339 MPa inward pressure on Face 5. Mounting and 5 mm mesh are unchanged. No code or solver was run."
+  },
+  {
+    "id": "653762804238477ca7e2814b51cb2ca3",
+    "role": "user",
+    "content": "Actually, drop that pressure. I need 331 N pulling along global minus Y at the same end instead. Everything else stays as it is."
+  },
+  {
+    "id": "b9a9756f857f46828781f3beb01d6a53",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **total force** on **Face 5 (highlighted in violet)**, in global coordinates: **X = 0.0 N, Y = -331.0 N, Z = 0.0 N**.",
+    "details": "Propose replacing the pressure on Face 5 with a 331 N force along global −Y. Keep the mounting and 5 mm mesh unchanged. No code or solver will run.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"51d5c4021e0a418798f052a7c4bba466\",\n  \"revision\": 14,\n  \"face_key\": \"python-ocp-v1:face:5\",\n  \"kind\": \"force\",\n  \"values\": {\n    \"x\": 0.0,\n    \"y\": -331.0,\n    \"z\": 0.0\n  },\n  \"record_id\": \"1b37dd4f-8852-44a1-ad1d-9942bbfb29d5\"\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "a73246afe1674fae9047af0005c31629",
+    "role": "user",
+    "content": "Confirm"
+  },
+  {
+    "id": "7275b084e1b44a8fb3ac24d066c12469",
+    "role": "assistant",
+    "content": "Saved: pressure replaced with a total 331 N force along global −Y on Face 5. Mounting and 5 mm mesh are unchanged. No code or solver was run."
+  }
+]

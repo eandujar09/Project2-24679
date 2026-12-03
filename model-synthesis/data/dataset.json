@@ -1,0 +1,19 @@
+{
+  "projection": "mechanical-student-v6-explicit-proposals",
+  "counts": {
+    "train": {
+      "replay": 1375,
+      "new_correction": 308
+    },
+    "validation": {
+      "replay": 214,
+      "new_correction": 92
+    }
+  },
+  "final_test_read": false,
+  "evaluation_read": false,
+  "public_path_replacements": {
+    "train": 8,
+    "validation": 4
+  }
+}

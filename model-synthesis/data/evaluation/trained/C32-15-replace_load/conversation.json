@@ -1,0 +1,82 @@
+[
+  {
+    "id": "801e0a8acb2748aaaa86b9845dec435f",
+    "role": "assistant",
+    "content": "Is this a mechanical, heat transfer, or fluid dynamics simulation?",
+    "details": "Opened **C32-15.step** with 13 original CAD faces.",
+    "question": {
+      "modelId": "1da3a573223d44788d4d28b270222f69",
+      "choices": [
+        {
+          "label": "Mechanical",
+          "value": "Mechanical",
+          "id": "0"
+        },
+        {
+          "label": "Heat transfer",
+          "value": "Heat transfer",
+          "id": "1"
+        },
+        {
+          "label": "Fluid dynamics",
+          "value": "Fluid dynamics",
+          "id": "2"
+        }
+      ],
+      "multiple": false
+    }
+  },
+  {
+    "id": "bf1c01f100b8403eb64401c9164ea8f7",
+    "role": "user",
+    "content": "Can we swap the end force for an inward pressure of 0.365 megapascals? That should be the only load; keep the mounting and mesh. Save changes with my confirmation. Do not execute code or run a solver."
+  },
+  {
+    "id": "9c558eb26c8a47ac8ea52a69f0e914fa",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **0.365 MPa pressure** on **Face 5 (highlighted in violet)** (positive = inward, negative = outward).",
+    "details": "Propose replacing the end force with 0.365 MPa inward pressure on the same face. Keep the mounting and 4.5 mm mesh unchanged. No code execution or solve.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"1da3a573223d44788d4d28b270222f69\",\n  \"revision\": 7,\n  \"face_key\": \"python-ocp-v1:face:5\",\n  \"kind\": \"pressure\",\n  \"values\": {\n    \"magnitude\": 0.365\n  }\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "f626f17e31994ef4bebac3ff0896cca3",
+    "role": "user",
+    "content": "The pressure should replace the existing end force, so it’s the only load, with no gravity."
+  },
+  {
+    "id": "81b7620f958b4e43be8cc553dfd7cc91",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **0.365 MPa pressure** on **Face 5 (highlighted in violet)** (positive = inward, negative = outward).",
+    "details": "Propose replacing the end force with 0.365 MPa inward pressure on Face 5. No code execution or solve.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"1da3a573223d44788d4d28b270222f69\",\n  \"revision\": 10,\n  \"face_key\": \"python-ocp-v1:face:5\",\n  \"kind\": \"pressure\",\n  \"values\": {\n    \"magnitude\": 0.365\n  },\n  \"record_id\": \"9557d6c4-b5d9-413c-aef8-0765512926c1\"\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "d3b7e42cba7b43f99e8e6e0c5dc44b55",
+    "role": "user",
+    "content": "Confirm"
+  },
+  {
+    "id": "1831903aa0254b3894e15c2b623e6e13",
+    "role": "assistant",
+    "content": "Saved: pressure 0.365 MPa on Face 5. The only load is now the 0.365 MPa inward pressure; no code or solve was run."
+  },
+  {
+    "id": "b890fd3b2f77409681a1c234d9e7cb2d",
+    "role": "user",
+    "content": "Actually, drop that pressure. I need 357 N pulling along global minus Y at the same end instead. Everything else stays as it is."
+  },
+  {
+    "id": "05b6807a19474f00bcf4be8de58afcca",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **total force** on **Face 5 (highlighted in violet)**, in global coordinates: **X = 0.0 N, Y = -357.0 N, Z = 0.0 N**.",
+    "details": "Propose replacing the end force with a 357 N force along global −Y on Face 5. Everything else stays unchanged; no code execution or solve.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"1da3a573223d44788d4d28b270222f69\",\n  \"revision\": 17,\n  \"face_key\": \"python-ocp-v1:face:5\",\n  \"kind\": \"force\",\n  \"values\": {\n    \"x\": 0.0,\n    \"y\": -357.0,\n    \"z\": 0.0\n  },\n  \"record_id\": \"9557d6c4-b5d9-413c-aef8-0765512926c1\"\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "fc3f4337959640c0a8f8b08c3b40c567",
+    "role": "user",
+    "content": "Confirm"
+  },
+  {
+    "id": "eea9061e024f42f7a3123abd78d307e5",
+    "role": "assistant",
+    "content": "Saved: 357 N force along global −Y on Face 5. Everything else is unchanged. No code or solve was run."
+  }
+]

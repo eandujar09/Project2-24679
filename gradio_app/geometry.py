@@ -29,6 +29,15 @@ COLORS = {
     "displacement": [104, 224, 167, 255],
     "force": [255, 141, 115, 255],
     "pressure": [115, 191, 255, 255],
+    'velocity_inlet': [65, 210, 180, 255],
+    'pressure_outlet': [255, 184, 90, 255],
+    'wall': [156, 163, 175, 255],
+    'symmetry': [105, 190, 240, 255],
+    'temperature': [255, 107, 107, 255],
+    'heat_flux': [255, 153, 71, 255],
+    'convection': [73, 211, 221, 255],
+    'radiation': [245, 158, 220, 255],
+    'adiabatic': [226, 209, 145, 255],
 }
 
 
@@ -79,6 +88,8 @@ def read_step(path: Path):
             "key": key, "index": index, "areaMm2": props.Mass(),
             "centroidMm": [center.X(), center.Y(), center.Z()],
             "triangleCount": len(triangles),
+            "surfaceType": str(BRepAdaptor_Surface(face).GetType()).split('GeomAbs_')[-1],
+            "boundsMm": mesh.bounds.tolist(),
         })
         explorer.Next()
     if not meshes:
@@ -151,7 +162,7 @@ def interior_surface_samples(face, target=9):
     return samples, "trimmed-uv-search"
 
 
-def mechanical_signatures(path):
+def mechanical_signatures(path, require_single_solid=True):
     """Exact interior surface samples for conservative cross-kernel matching."""
     shape = read_shape(path)
     solids = TopExp_Explorer(shape, TopAbs_SOLID)
@@ -159,7 +170,7 @@ def mechanical_signatures(path):
     while solids.More():
         count += 1
         solids.Next()
-    if count != 1:
+    if require_single_solid and count != 1:
         raise ValueError("The deterministic solver currently requires exactly one solid (no assemblies, shells, or beams).")
     signatures = []
     explorer = TopExp_Explorer(shape, TopAbs_FACE)

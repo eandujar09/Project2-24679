@@ -1,0 +1,9 @@
+# Local reviewer UI and STEP geometry, tested with Python 3.12
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+python-multipart>=0.0.20,<1
+pydantic>=2.10,<3
+cadquery-ocp>=7.8,<7.10
+numpy>=2,<3
+trimesh>=4.6,<5
+pillow>=11,<14

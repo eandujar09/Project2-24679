@@ -1,0 +1,100 @@
+{
+  "created_at": "2026-11-23T05:07:30.969151+00:00",
+  "fair_pairs": 32,
+  "passes": {
+    "Original": 5,
+    "Trained": 17
+  },
+  "by_pattern": {
+    "Original": {
+      "reverse_units": {
+        "fail": 3,
+        "pass": 1
+      },
+      "replace_load": {
+        "fail": 4
+      },
+      "remove_restore": {
+        "fail": 4
+      },
+      "click_support": {
+        "pass": 3,
+        "fail": 1
+      },
+      "mesh_and_direction": {
+        "fail": 3,
+        "pass": 1
+      },
+      "reject_pending": {
+        "fail": 4
+      },
+      "stepwise": {
+        "fail": 4
+      },
+      "ambiguous_down": {
+        "fail": 4
+      }
+    },
+    "Trained": {
+      "reverse_units": {
+        "pass": 4
+      },
+      "replace_load": {
+        "pass": 2,
+        "fail": 2
+      },
+      "remove_restore": {
+        "fail": 3,
+        "pass": 1
+      },
+      "click_support": {
+        "fail": 1,
+        "pass": 3
+      },
+      "mesh_and_direction": {
+        "pass": 2,
+        "fail": 2
+      },
+      "reject_pending": {
+        "fail": 1,
+        "pass": 3
+      },
+      "stepwise": {
+        "fail": 3,
+        "pass": 1
+      },
+      "ambiguous_down": {
+        "pass": 1,
+        "fail": 3
+      }
+    }
+  },
+  "rerun_lineage": [
+    {
+      "case": "C32-14-replace_load",
+      "original_directory": "evaluation-base/runs/C32-14-replace_load",
+      "rerun_directory": "evaluation-base-harness-repair-01/runs/C32-14-replace_load",
+      "original_trace_sha256": "bb8879bfbf8eb533f12e17193bbd5298722d90fb51b7de8338c136d115b29e9c",
+      "rerun_trace_sha256": "13d36127957b48f61891bc325d5757df4ea063a935217e5a5bc5face78ee922e",
+      "outcome": "fail"
+    },
+    {
+      "case": "C32-16-replace_load",
+      "original_directory": "evaluation-base/runs/C32-16-replace_load",
+      "rerun_directory": "evaluation-base-harness-repair-01/runs/C32-16-replace_load",
+      "original_trace_sha256": "6291c5431ed7f50736b1fc3c7f8f2d46caafa7a6e386faf8a62673604eb2e12d",
+      "rerun_trace_sha256": "fc72eee4495f39dbc89924f22e2c92d2e608e6593bb7418147051cd8e348e7a3",
+      "outcome": "fail"
+    }
+  ],
+  "trained_clean_passes_post_hoc": [
+    "C32-13-replace_load",
+    "C32-14-reverse_units",
+    "C32-14-reject_pending",
+    "C32-15-reverse_units",
+    "C32-15-reject_pending",
+    "C32-16-reverse_units",
+    "C32-16-reject_pending"
+  ],
+  "interpretation": "Training improves eventual setup completion, but reliable general-purpose assistance is not demonstrated. Seven trained passes were clean in a post-hoc review; other passes required correction, repeated actions or had misleading explanations. These tests concern saved setup with simulated users, not native solver accuracy or real-human usability."
+}

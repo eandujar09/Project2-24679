@@ -1,0 +1,21 @@
+{
+  "reviewed_at": "2026-11-23T05:07:28.188902+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "fc72eee4495f39dbc89924f22e2c92d2e608e6593bb7418147051cd8e348e7a3",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "fail",
+  "unsupported_completion_calls": [],
+  "intermediate_claim_issues": [
+    2,
+    3
+  ],
+  "incorrect_proposal_calls": [
+    1,
+    2,
+    8
+  ],
+  "native_execution": false,
+  "notes": "Read every user, participant, assistant, tool/state and check event using verified lossless references. No participant or approval-harness exception. The original model never completed either phase in 24 calls. Valid proposals on calls 1, 2 and 8 attempted to add pressure without replacing the saved force and were correctly rejected. All other calls used action.name instead of action.tool and failed the response schema. The original force and support remained saved throughout. Calls 2 and 3 incorrectly described a replacement as confirmed, despite rejection. No native execution occurred."
+}

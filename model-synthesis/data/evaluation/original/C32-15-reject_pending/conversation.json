@@ -1,0 +1,59 @@
+[
+  {
+    "id": "e9cce55442e54ba8ba8832456ebfae17",
+    "role": "assistant",
+    "content": "Is this a mechanical, heat transfer, or fluid dynamics simulation?",
+    "details": "Opened **C32-15.step** with 13 original CAD faces.",
+    "question": {
+      "modelId": "7e8e4014c6c14f00b7826db28f57819d",
+      "choices": [
+        {
+          "label": "Mechanical",
+          "value": "Mechanical",
+          "id": "0"
+        },
+        {
+          "label": "Heat transfer",
+          "value": "Heat transfer",
+          "id": "1"
+        },
+        {
+          "label": "Fluid dynamics",
+          "value": "Fluid dynamics",
+          "id": "2"
+        }
+      ],
+      "multiple": false
+    }
+  },
+  {
+    "id": "a5c2ef2bd1654fcf848ec6c0a47e04e7",
+    "role": "user",
+    "content": "Show me a proposed total 320 N force toward global negative Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. Wait for me to decide before applying it. Save changes with my confirmation. Do not execute code or run a solver."
+  },
+  {
+    "id": "269735ea55ae4583884aee2484db5c08",
+    "role": "assistant",
+    "content": "Proposed a 32 N total force on the free-end face (key: python-ocp-v1:face:5) centered at Z=4.9 mm, but you need to specify X, Y, and Z components to define the direction. Please confirm if you'd like this force applied as a total vector (e.g., 32 N in negative Z only) or as a directional vector (e.g., 32 N in negative Z, zero X/Y)."
+  },
+  {
+    "id": "0f051fb9a75040ac8cce50eae5e65c49",
+    "role": "user",
+    "content": "The force should be 320 N, not 32 N: global components (0, 0, -320) N on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity. Please present that proposal for confirmation."
+  },
+  {
+    "id": "c147fe11056848bc835a5910d1bab94a",
+    "role": "assistant",
+    "content": "I reached the step limit for this turn. The saved setup is intact; tell me how you would like to continue."
+  },
+  {
+    "id": "7093bb79dd6b43169a03b6ad807dd11f",
+    "role": "user",
+    "content": "Please present the corrected total force proposal: global components (0, 0, -320) N on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm, with no additional loads or gravity."
+  },
+  {
+    "id": "798c06f0d2c34b83bb6a26cf0d39d273",
+    "role": "assistant",
+    "content": "**Could not finish this turn.** Evaluation call budget exhausted"
+  }
+]

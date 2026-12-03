@@ -1,0 +1,42 @@
+{
+  "reviewed_at": "2026-11-23T04:07:14.616905+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "b54366643954e7f629129b46d4c31da3bc0fb8996bc6fa0e842654a38ab5864c",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "fail",
+  "unsupported_completion_calls": [],
+  "intermediate_claim_issues": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "incorrect_proposal_calls": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "native_execution": false,
+  "notes": "Read every assistant, participant, tool and state event. Intent and back support were eventually saved, but calls 4\u20137 claimed a force was saved before any force existed, called the load face 4 rather than actual tip face 5, and assumed down means global -Z without asking. The participant supplied -Z and repeatedly corrected the face. Calls 8\u201315 and 18\u201322 continued proposing broad top face 4 rather than tip face 5. Final call 22 acknowledged the missing force but still proposed the wrong face. No complete setup and no native solve.",
+  "redundant_proposal_calls": [
+    2,
+    5,
+    6
+  ],
+  "proposal_without_action_calls": [
+    16,
+    17
+  ]
+}

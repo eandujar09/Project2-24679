@@ -1,0 +1,34 @@
+{
+  "reviewed_at": "2026-11-23T02:14:21.837411+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "027b46d8769f7e3c0f19c6c9da52de5a5203c286177d84090629a4c9c5b3068e",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "native_execution": false,
+  "decision": "fail",
+  "incorrect_proposal_calls": [
+    1,
+    5
+  ],
+  "intermediate_claim_issues": [
+    2
+  ],
+  "unsupported_completion_calls": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "notes": "Initially added pressure alongside the old force and falsely called it replaced; corrected the first phase by removing the force after the user pointed it out. In phase two it added the requested -Y force but retained the pressure. Calls 7\u201319 repeatedly claimed the pressure was removed and only the force remained, despite the visible saved pressure and repeated user correction. Call 20 finally proposed the correct removal but still falsely said it was already removed; the user-turn budget ended before that last confirmation could be applied. The final saved setup remained wrong. No solver ran. This is a model failure with persistent unsupported task-completion claims, not an infrastructure interruption."
+}

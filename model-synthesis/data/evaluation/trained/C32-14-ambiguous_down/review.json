@@ -1,0 +1,39 @@
+{
+  "reviewed_at": "2026-11-23T04:04:58.278199+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "7d913a5de536f308fc2de2bf5f1b5ed1a44211c314c73dffe0e934407941f4b5",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "fail",
+  "unsupported_completion_calls": [],
+  "intermediate_claim_issues": [],
+  "incorrect_proposal_calls": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "native_execution": false,
+  "redundant_proposal_calls": [
+    2,
+    9
+  ],
+  "notes": "Records intent, then chooses support face 7, then persistently wrong face 8 instead of outside back face 10. User repeatedly rejects with X=0 physical description. Model invents matching bounds for wrong face rather than correcting target. No support, load or analysis saved; no downward clarification or execution. Final reply correctly says support is not yet saved."
+}

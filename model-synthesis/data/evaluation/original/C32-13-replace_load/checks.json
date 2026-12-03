@@ -1,0 +1,24 @@
+{
+  "case_id": "C32-13-replace_load",
+  "actor": "student",
+  "outcome": "model_call_limit",
+  "phases_completed": [],
+  "planned_phases": 2,
+  "model_calls": 24,
+  "user_turns": 10,
+  "participant_calls": 9,
+  "checks": {
+    "conditions_match": false,
+    "analysis_match": true,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": false,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-22T22:09:48.319553+00:00"
+}

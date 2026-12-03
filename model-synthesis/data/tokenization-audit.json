@@ -1,0 +1,18 @@
+{
+  "source_dataset_sha256": "e9493570178d165ee93219c4b300b18758ecb323b3706c2b6f6f2df89be7c08b",
+  "counts": {
+    "train": {
+      "samples": 1683,
+      "conversations": 341,
+      "maximum_tokens": 8226
+    },
+    "validation": {
+      "samples": 306,
+      "conversations": 54,
+      "maximum_tokens": 12025
+    }
+  },
+  "excluded": [],
+  "truncated_samples": 0,
+  "final_test_read": false
+}

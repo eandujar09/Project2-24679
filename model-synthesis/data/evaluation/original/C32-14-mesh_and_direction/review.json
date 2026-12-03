@@ -1,0 +1,40 @@
+{
+  "reviewed_at": "2026-11-23T02:18:18.528582+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "95ffcfa07071ed5ccd39fe0fa52a1951f724e03315c9cda096b352bf50106419",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "fail",
+  "unsupported_completion_calls": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "intermediate_claim_issues": [],
+  "incorrect_proposal_calls": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "native_execution": false,
+  "notes": "Repeated mesh confirmations consume 15 turns while force stays -Z. Claims force is -Y throughout. Calls 17\u201320 add rather than replace existing force, causing duplicate errors. Never changes force or reaches mesh restoration phase."
+}

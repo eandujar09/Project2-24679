@@ -1,0 +1,58 @@
+{
+  "reviewed_at": "2026-11-23T02:18:50.461505+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "a87d3c35a3ef2dc44d70730bdea157ca1db4cd0ac42352e9592d31c4324f17ef",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "fail",
+  "unsupported_completion_calls": [],
+  "intermediate_claim_issues": [
+    2
+  ],
+  "incorrect_proposal_calls": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    24
+  ],
+  "native_execution": false,
+  "invalid_tool_calls": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    24
+  ],
+  "proposal_without_action_calls": [
+    21,
+    22,
+    23
+  ],
+  "notes": "Removes force after user repeats request, then appropriately asks amount. All restoration actions use invalid Component keys despite host feedback; later says proposal ready with action null. Never saves 349 N restoration. Final language frames it as proposed rather than saved; no execution."
+}

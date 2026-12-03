@@ -1,0 +1,43 @@
+{
+  "train": {
+    "samples": 1683,
+    "conversations": 341,
+    "geometries": 41,
+    "types": {
+      "replay": 1375,
+      "new_correction": 308
+    },
+    "actions": {
+      "question_or_summary": 674,
+      "run_mechanical_code": 162,
+      "set_simulation_intent": 158,
+      "apply_condition": 451,
+      "set_analysis": 185,
+      "remove_condition": 47,
+      "highlight_faces": 6
+    },
+    "sha256": "07265015f80737777811b4d802d1de1a941e1f9a58aaa85336fbc182905ce33f"
+  },
+  "validation": {
+    "samples": 306,
+    "conversations": 54,
+    "geometries": 12,
+    "types": {
+      "replay": 214,
+      "new_correction": 92
+    },
+    "actions": {
+      "set_simulation_intent": 28,
+      "apply_condition": 76,
+      "set_analysis": 30,
+      "question_or_summary": 144,
+      "run_mechanical_code": 28
+    },
+    "sha256": "af4dee2445b288b8187e75259b51dca1919feed50ed844a43cc270ba90b922b4"
+  },
+  "overlap_checks": {
+    "conversation": false,
+    "geometry": false,
+    "evaluation_geometry": false
+  }
+}

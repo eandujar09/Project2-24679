@@ -1,0 +1,37 @@
+{
+  "case_id": "C32-14-mesh_and_direction",
+  "actor": "student",
+  "outcome": "turn_limit",
+  "phases_completed": [],
+  "planned_phases": 2,
+  "model_calls": 20,
+  "user_turns": 20,
+  "participant_calls": 20,
+  "checks": {
+    "conditions_match": false,
+    "analysis_match": true,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    }
+  ],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": false,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-22T23:39:51.347590+00:00"
+}
