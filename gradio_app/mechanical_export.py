@@ -67,6 +67,9 @@ def export_options(service, session):
     """The same availability rules drive disabled UI controls and the endpoint."""
     options = {'setup': {'enabled': False, 'reason': 'Confirm a simulation setup first.'},
                'solved': {'enabled': False, 'reason': 'Complete a successful simulation first.'}}
+    if service.reviewer_mode:
+        from .review_mode import SOLVER_NOTICE
+        return {kind: {'enabled': False, 'reason': SOLVER_NOTICE} for kind in options}
     if not session.model_id:
         return options
     project = service.workspace.get(session.model_id)

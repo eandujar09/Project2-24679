@@ -2,6 +2,8 @@
 
 **Upload STEP CAD, describe a simulation, review the agent's highlighted faces and proposed conditions, then run Ansys and inspect the results.** This is a working Project 2 prototype for conversational simulation setup, not a general CAD editor or an engineering certification tool.
 
+**For grading, [run Studio locally with your own Codex login](LOCAL_REVIEW.md).** The reviewer includes interactive CAD setup and recorded Mechanical and Fluent results.
+
 **Start with the [Prototype package](PROTOTYPE_PACKAGE.md).** It is the shareable project artifact: current status, walkthrough, measured evidence, limitations, and links to the implementation and demo files.
 
 ![Live Simulation Studio with the included bracket](docs/evidence/live-studio.png)
@@ -19,7 +21,7 @@
 | Checks | 196 Python tests, 17 JavaScript tests and nine Studio browser tests passed; both frontends build |
 | Status | Working research prototype; Mechanical and Fluent execution, thermal annotations and fluid-domain preparation implemented |
 
-The repository is private. Reviewers need GitHub access; the live app additionally requires Tailscale and the application login. Credentials and runtime CAD databases are excluded. The default `main` branch predates this demo: share the branch-specific [package link](https://github.com/eandujar09/Project2-24679/blob/feat/simulation-studio-demo/PROTOTYPE_PACKAGE.md).
+The demo source is public. Access to the team-hosted app requires Tailscale and its application login. Credentials and runtime CAD databases are excluded. The default `main` branch predates this demo: share the branch-specific [package link](https://github.com/eandujar09/Project2-24679/blob/feat/simulation-studio-demo/PROTOTYPE_PACKAGE.md).
 
 ## What it does
 

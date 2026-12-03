@@ -121,7 +121,9 @@ def install_studio(server, service, chat_model=None):
                         if url:
                             downloads.append({'url': url, 'label': label, 'filename': Path(s.result[key]).name})
             return {'context': context, 'viewer': viewer, 'messages': messages,
-                    'chatModel': s.chat_model, 'chatModels': choices(),
+                    'reviewerMode': service.reviewer_mode, 'chatModel': s.chat_model,
+                    'chatModels': ([{'id': 'codex', 'label': 'Codex · your account', 'available': True}]
+                                   if service.reviewer_mode else choices()),
                     'busy': s.busy or s.running or sid in active, 'proposalToken': proposal_token(s),
                     'status': statuses.get(sid, 'Thinking…') if sid in active else (
                         'Creating fluid geometry…' if s.domain_building else 'Exporting Mechanical setup…' if s.exporting else 'Running Ansys…' if s.running else 'Review proposal' if s.pending_confirmation else 'Ready'),
@@ -318,6 +320,9 @@ def install_studio(server, service, chat_model=None):
 
     @api.post('/connection')
     def connection():
+        if service.reviewer_mode:
+            from .review_mode import SOLVER_NOTICE
+            raise HTTPException(503, SOLVER_NOTICE)
         from .remote import check_connection
         try:
             return {'message': check_connection()}

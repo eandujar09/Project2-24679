@@ -28,6 +28,10 @@ Simulation Studio lets a user describe an analysis beside an interactive CAD mod
 | Reproduction | [Setup](docs/SETUP.md), [configuration examples](config/), [test commands](docs/VERIFICATION.md#repeat-the-checks) |
 | Limits | [Supported scope and remaining work](docs/LIMITATIONS.md) |
 
+## Local reviewer edition
+
+[Start the reviewer edition](LOCAL_REVIEW.md) to try the CAD and chat interface with your own Codex account. The walkthrough includes a sample part and recorded solver evidence.
+
 ## A short demonstration
 
 1. Import `simple-bracket.step`, choose **Mechanical**, and use **Guided simulation**.
@@ -91,7 +95,7 @@ A major unresolved issue is whether a plausible, converged setup represents the 
 
 ## Review and access
 
-- **GitHub:** the repository is private. Grant reviewers access before sharing this branch-specific package link. Default `main` predates the demo.
+- **GitHub:** the demo source is public. Default `main` predates the demo.
 - **Live app:** the host must be awake and running Studio; reviewers need authorized Tailscale access and the demo login separately. `127.0.0.1` refers to their own device, not the shared demo.
 - **Without VPN/Ansys:** inspect this document, source, screenshots and outputs, download the bracket, and run unlicensed checks or the synthetic UI fixture in [Setup](docs/SETUP.md).
 - **Offline:** a source archive of this branch contains the document, figures, code and examples. It excludes credentials, installed environments, Ansys and live CAD databases. Real solver runs need the documented external software and licenses.

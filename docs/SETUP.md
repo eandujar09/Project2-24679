@@ -2,6 +2,8 @@
 
 Use the demo branch. This repository does not bundle Ansys, licenses, model-provider accounts, credentials, virtual environments or the live CAD database.
 
+For the local grader walkthrough, follow [Local reviewer setup](../LOCAL_REVIEW.md). It uses a personal Codex login and a separate workspace. The instructions below reproduce the team configuration.
+
 ## Mac development
 
 Prerequisites: Git, Python 3.12, and Node.js 20.19+ or 22.12+ (Node 24 also works). Use Python 3.12 for the documented Studio setup. The solver can use its own compatible Python on Windows.

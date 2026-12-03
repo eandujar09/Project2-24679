@@ -48,7 +48,8 @@ class CADSession:
 
 
 class ChatWorkspace:
-    def __init__(self, workspace, runner=None, code_runner=None, fluent_runner=None):
+    def __init__(self, workspace, runner=None, code_runner=None, fluent_runner=None, *, reviewer_mode=False):
+        self.reviewer_mode = reviewer_mode
         self.workspace = workspace
         self.lock = RLock()
         self.sessions = {}
@@ -69,7 +70,11 @@ class ChatWorkspace:
                 raise ValueError('Choose Guided or Autonomous mode and a visual assistance setting.')
             from .chat_models import validate_selection
             chat_model = chat_model or s.chat_model
-            validate_selection(chat_model, self.context(sid), interaction_mode, visual_enabled)
+            if self.reviewer_mode:
+                if chat_model != 'codex':
+                    raise ValueError('Choose Codex for this local reviewer session.')
+            else:
+                validate_selection(chat_model, self.context(sid), interaction_mode, visual_enabled)
             if (s.interaction_mode, s.visual_enabled, s.chat_model) == (interaction_mode, visual_enabled, chat_model):
                 return
             cancelled_proposal = s.pending_confirmation is not None and s.chat_model != chat_model
@@ -90,7 +95,7 @@ class ChatWorkspace:
             raise ValueError('Invalid CAD session.')
         with self.lock:
             if session_id not in self.sessions:
-                self.sessions[session_id] = CADSession(session_id, messages=[{
+                self.sessions[session_id] = CADSession(session_id, chat_model='codex' if self.reviewer_mode else 'opencode', messages=[{
                     'role': 'assistant', 'content': 'Upload a STEP model to begin.'}])
             return self.sessions[session_id]
 
@@ -226,7 +231,7 @@ class ChatWorkspace:
                     'highlightedFaceKeys': list(s.highlighted),
                     'executionMode': 'generated-python', 'faces': compact[:500], 'faceCount': len(faces), 'facesTruncated': len(faces) > 500,
                     'boundaryConditions': project['boundaryConditions'] if project else [],
-                    'availableSolvers': ['mechanical', 'fluent'],
+                    'availableSolvers': [] if self.reviewer_mode else ['mechanical', 'fluent'],
                     'simulationIntent': project.get('simulationIntent') if project else None,
                     'awaitingSimulationChoice': s.awaiting_simulation_choice,
                     'question': self.current_question(s),
@@ -290,6 +295,10 @@ class ChatWorkspace:
         return s, self.workspace.get(model_id)
 
     def apply(self, sid, tool, arguments):
+        if self.reviewer_mode:
+            from .review_mode import SETUP_TOOLS, SOLVER_NOTICE
+            if tool not in SETUP_TOOLS:
+                raise ValueError(SOLVER_NOTICE)
         args = dict(arguments)
         if tool == 'create_fluid_domain':
             return self.create_domain(sid,args)

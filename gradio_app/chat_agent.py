@@ -313,7 +313,14 @@ class ChatAgent:
                     context['selectedFace'] = bounded(context['selectedFace'], 6000)
                 with self.service.lock:
                     scope = ToolScope(context, session.tool_condition_handles)
-                prompt = instructions(session.interaction_mode) + '\n\nCAD_REQUEST_JSON\n' + json.dumps({'tools': scope.schemas(tool_schemas(session.visual_enabled)), 'context': scope.context(context),
+                schemas = tool_schemas(session.visual_enabled)
+                if self.service.reviewer_mode:
+                    from .review_mode import REVIEWER_INSTRUCTIONS, reviewer_tools
+                    guidance = REVIEWER_INSTRUCTIONS + TOOL_SCOPE_INSTRUCTIONS + VISUAL_WORKFLOW
+                    schemas = reviewer_tools(schemas)
+                else:
+                    guidance = instructions(session.interaction_mode)
+                prompt = guidance + '\n\nCAD_REQUEST_JSON\n' + json.dumps({'tools': scope.schemas(schemas), 'context': scope.context(context),
                          'conversation': conversation, 'latestProgram': latest_program, 'toolObservationsThisTurn': observations[-12:]}, ensure_ascii=False)
                 execute_approved = approved is not None
                 if execute_approved:
@@ -354,6 +361,11 @@ class ChatAgent:
                 except ValueError as exc:
                     observations.append({'tool': action.tool, 'ok': False, 'error': str(exc)})
                     continue
+                if self.service.reviewer_mode:
+                    from .review_mode import SETUP_TOOLS, SOLVER_NOTICE
+                    if action.tool not in SETUP_TOOLS:
+                        self.service.add_message(sid, 'assistant', SOLVER_NOTICE)
+                        break
                 if action.tool in GUARDED_TOOLS and not execute_approved and session.interaction_mode == 'guided':
                     try:
                         propose(self.service,sid,action.tool,action.arguments,decision.reply,decision.details)
