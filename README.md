@@ -58,7 +58,8 @@ Open `http://127.0.0.1:7860/` on that Mac. The OpenCode/model connection and lic
 
 | Document | Purpose |
 | --- | --- |
-| [Prototype package](PROTOTYPE_PACKAGE.md) | Single starting document for review |
+| [Submission index](SUBMISSION.md) | Canvas-ready links to the GUI, model, data and source |
+| [Hosted prototype record](PROTOTYPE_PACKAGE.md) | Historical measurements and solver evidence |
 | [Demo guide](docs/DEMO.md) | CAD, prompts, expected behavior, exports and recovery |
 | [Setup](docs/SETUP.md) | Reproduce environments and configure private connections |
 | [Architecture and tools](docs/ARCHITECTURE.md) | Agent loop, state, tool branches and solver boundaries |
