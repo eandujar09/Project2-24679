@@ -18,8 +18,8 @@ Simulation Studio helps an occasional simulation user describe how a part is hel
 | Component | Start here |
 | --- | --- |
 | Interface | [Grader launcher and dependencies](grader/) · [User's 50 N bracket walkthrough](grader/walkthrough/) |
-| Model | [Qwen model card and downloadable LoRA weights](model-synthesis/model/) · [actual hosted Qwen interaction](model-synthesis/model/studio-integration.json) |
-| Data | [Dataset card, training and validation splits](model-synthesis/data/) · [32 paired evaluation tasks](model-synthesis/data/evaluation/) |
+| Model | [Hugging Face model card and trained LoRA weights](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [actual hosted Qwen interaction](model-synthesis/model/studio-integration.json) |
+| Data | [Hugging Face dataset, training and validation splits](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup) · [32 paired evaluation tasks](model-synthesis/data/evaluation/) |
 | Licensed outputs | [Mechanical mesh study](examples/simple-bracket/verified-demo.json) · [Fluent convergence record](docs/evidence/fluent-verified-run.json) · [native pressure plot](docs/evidence/native-pressure.png) |
 | Implementation | [Architecture](docs/ARCHITECTURE.md) · [agent and shared state](gradio_app/) · [browser UI](src/studio/) · [Mechanical](mechanical/) · [Fluent](fluent/) |
 | Reproduction | [Submission checks](grader/VERIFICATION.md) · [model experiment](experiments/) · [team environment and safe configuration](docs/SETUP.md) · [supported scope](docs/LIMITATIONS.md) |

@@ -10,11 +10,11 @@ In the private cloud deployment, a user opens Studio in a browser over Tailscale
 
 ## Models
 
-**Model:** [Mechanical Qwen model card, LoRA weights and recorded integration](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype/model-synthesis/model). We fine-tuned Qwen3-4B-Instruct-2507 on reviewed Sol replies and tool calls. It completed 17 of 32 held-out setup tasks, compared with 5 for original Qwen. The hosted prototype offers it for guided Mechanical setup. Clarification and multi-step corrections remain inconsistent.
+**Model:** [Hugging Face model card and trained LoRA weights](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [recorded Studio integration](model-synthesis/model/studio-integration.json). We fine-tuned Qwen3-4B-Instruct-2507 on reviewed Sol replies and tool calls. The original Qwen weights stayed fixed while training updated 7,340,032 adapter parameters. Loading the adapter with the pinned base reproduces the fine-tuned model. It completed 17 of 32 held-out setup tasks, compared with 5 for original Qwen. The hosted prototype offers it for guided Mechanical setup. Clarification and multi-step corrections remain inconsistent.
 
 ## Data
 
-**Dataset:** [Dataset card, training and validation data, CAD and test records](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype/model-synthesis/data). The synthetic corpus includes 1,683 training turns, 306 validation turns and 32 paired evaluation tasks using separate CAD files. The card documents generation, filtering, split boundaries, release constraints and coverage.
+**Dataset:** [Hugging Face dataset card, browsable splits, CAD and held-out tests](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup) · [release files in GitHub](model-synthesis/data/). The synthetic corpus includes 1,683 training turns, 306 validation turns and 32 paired evaluation tasks using separate CAD files. The card documents generation, filtering, split boundaries, release constraints and coverage.
 
 ## Code Repositories
 

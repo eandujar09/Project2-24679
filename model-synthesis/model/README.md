@@ -1,5 +1,7 @@
 # Model card · Simulation Studio Mechanical assistant
 
+[Model card and downloadable LoRA adapter on Hugging Face](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora)
+
 **Artifact:** [Fine-tuned LoRA adapter](adapter/adapter_model.safetensors) · [PEFT configuration](adapter/adapter_config.json) · [training record](training-record.json) · [hosted integration record](studio-integration.json)
 
 The student model proposes one structured reply or tool call at a time for guided static structural setup. Its input combines the user’s message, CAD face descriptors, selected faces, confirmed conditions, pending proposals, and prior tool observations. Studio validates the proposed action and asks for approval before changing a condition. The user decides whether the physical assumptions are appropriate.

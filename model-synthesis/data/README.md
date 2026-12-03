@@ -1,5 +1,7 @@
 # Dataset card · Mechanical setup conversations
 
+[Dataset card and browsable splits on Hugging Face](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup)
+
 **[Example labeled turn](example-turn.json)** · **[Training JSONL](train.jsonl)** · **[Validation JSONL](validation.jsonl)** · **[Held-out tasks and both models’ conversations](evaluation/)**
 
 The data capture how a simulation assistant should translate a user’s physical intent into a tool call, ask for missing information, or revise a prior setup. One JSONL row is one supervised assistant turn. The same conversation can contribute several rows. Clone the repository or choose **Download raw file** on GitHub for the full splits.
