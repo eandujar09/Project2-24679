@@ -4,9 +4,9 @@ Simulation Studio helps an occasional simulation user describe how a part is hel
 
 **[Functional prototype submission](SUBMISSION.md)** · **[Run the grader edition](grader/)** · **[Follow the recorded bracket demo](grader/walkthrough/)**
 
-## Two ways to use Studio
+## Where Studio runs
 
-| | Team-hosted deployment | Locally deployed grader edition |
+| | Private cloud deployment on the lab machine | Locally deployed grader edition |
 | --- | --- | --- |
 | Where it runs | A browser connects over Tailscale to Studio on the team's lab machine. The private Windows environment runs the licensed Ansys workers. | The grader launches Studio on their own computer and opens the loopback address in a browser. |
 | AI assistant | Sol via OpenCode, or the experimental trained Qwen for guided Mechanical setup. | Codex with the grader's own device-code login. |

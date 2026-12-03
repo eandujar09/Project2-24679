@@ -1,6 +1,6 @@
 # Run Simulation Studio on your computer
 
-The local grader edition lets you import a STEP part, ask for a load or support in everyday language, inspect the highlighted face, and approve the change in chat. The team also operates a private browser-accessible deployment with licensed Ansys solvers on a lab machine. The local edition uses the same CAD and setup workflow with your own Codex account. You can inspect all demonstration and solver evidence directly on GitHub without signing in to Studio.
+The local grader edition lets you import a STEP part, ask for a load or support in everyday language, inspect the highlighted face, and approve the change in chat. In the team’s private cloud deployment, users connect through a browser over Tailscale and licensed Ansys solvers run on the Windows lab machine. The local edition uses the same CAD and setup workflow with your own Codex account. You can inspect all demonstration and solver evidence directly on GitHub without signing in to Studio.
 
 ## Start the GUI
 
