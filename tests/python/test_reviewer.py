@@ -28,10 +28,13 @@ class ReviewerTests(unittest.TestCase):
                     self.assertEqual((r.status_code, r.json()['detail']), (503, SOLVER_NOTICE))
                 initial = client.post(api + '/sessions').json()
                 session = api + '/sessions/' + initial['context']['sessionId']
-                cad = Path(__file__).resolve().parents[2] / 'examples/simple-bracket/simple-bracket.step'
-                with cad.open('rb') as step:
-                    snap = client.post(session + '/upload', files={'file': (cad.name, step)}).json()
-                self.assertEqual(snap['context']['faceCount'], 9)
+                cad = Path(__file__).resolve().parents[2] / 'grader/walkthrough/sharp-asymmetric-corner-bracket.step'
+                sample = client.get('/review/examples/bracket')
+                self.assertEqual(sample.content, cad.read_bytes())
+                self.assertIn(cad.name, sample.headers['content-disposition'])
+                snap = client.post(session + '/upload', files={'file': (cad.name, sample.content)}).json()
+                self.assertEqual(snap['context']['faceCount'], 8)
+                self.assertEqual(snap['context']['boundaryConditions'], [])
                 self.assertEqual(snap['chatModel'], 'codex')
                 self.assertEqual(snap['context']['availableSolvers'], [])
                 self.assertFalse(snap['context']['programAttempts'])

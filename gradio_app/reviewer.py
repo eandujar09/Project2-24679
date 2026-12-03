@@ -89,7 +89,7 @@ def build_reviewer(data_dir, model=None):
     evidence = {'mechanical': root / 'examples/simple-bracket/verified-demo.json',
                 'fluent': root / 'docs/evidence/fluent-verified-run.json',
                 'pressure': root / 'docs/evidence/native-pressure.png',
-                'bracket': root / 'examples/simple-bracket/simple-bracket.step'}
+                'bracket': root / 'grader/walkthrough/sharp-asymmetric-corner-bracket.step'}
 
     @server.get('/review/examples/{name}', include_in_schema=False)
     def example(name: str):
