@@ -13,11 +13,11 @@ The licensed Ansys solvers run on the team’s private lab machine. A local solv
 
 ## Models
 
-The team hosts the fine-tuned Qwen model on the same private Windows lab computer that runs Ansys. The **local grader edition** uses your own Codex account for chat and cannot access the lab’s Qwen service. The recorded session below shows Qwen working in the hosted version of Studio.
+The team hosts the fine-tuned Qwen model on the same private Windows lab computer that runs Ansys. The **local grader edition** uses your own Codex account for chat and cannot access the lab’s Qwen service.
 
-We fine-tuned Qwen3-4B-Instruct-2507 with LoRA on reviewed Sol replies and tool calls. It completed 17 of 32 held-out setups, compared with 5 for original Qwen. In the hosted Studio session, it saved a fixed support but guessed what “downward” meant.
+We fine-tuned Qwen3-4B-Instruct-2507 with LoRA on reviewed Sol replies and tool calls. It completed 17 of 32 held-out setups, compared with 5 for original Qwen.
 
-[Hugging Face model card, weights and loading example](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [Qwen working inside Studio](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/model-synthesis/model/studio-integration.json) · [Paired tests and error reviews](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype/model-synthesis/data/evaluation)
+[Hugging Face model card, weights and loading example](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [Qwen in the hosted app](docs/TRAINED_QWEN.md) · [Held-out test results and paired reviews on Hugging Face](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/tree/main/evaluation)
 
 ## Data
 

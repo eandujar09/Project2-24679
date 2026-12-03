@@ -10,7 +10,7 @@ In the private cloud deployment, a user opens Studio in a browser over Tailscale
 
 ## Models
 
-**Model:** [Hugging Face model card and trained LoRA weights](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [recorded Studio integration](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/model-synthesis/model/studio-integration.json). We fine-tuned Qwen3-4B-Instruct-2507 on reviewed Sol replies and tool calls. The original Qwen weights stayed fixed while training updated 7,340,032 adapter parameters. Loading the adapter with the pinned base reproduces the fine-tuned model. It completed 17 of 32 held-out setup tasks, compared with 5 for original Qwen. The hosted prototype offers it for guided Mechanical setup. Clarification and multi-step corrections remain inconsistent.
+**Model:** [Hugging Face model card and trained LoRA weights](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [hosted model configuration](docs/TRAINED_QWEN.md). We fine-tuned Qwen3-4B-Instruct-2507 on reviewed Sol replies and tool calls. The original Qwen weights stayed fixed while training updated 7,340,032 adapter parameters. Loading the adapter with the pinned base reproduces the fine-tuned model. It completed 17 of 32 held-out setup tasks, compared with 5 for original Qwen. The hosted prototype offers it for guided Mechanical setup. Clarification and multi-step corrections remain inconsistent.
 
 ## Data
 
