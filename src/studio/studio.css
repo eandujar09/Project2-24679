@@ -252,3 +252,17 @@ label.composer-mode {display:inline-flex;align-items:center;border:1px solid var
 .model-choice-note { color: var(--text-3, #999); font-size: 11px; }
 
 .solver-badge.solver-offline { background:var(--raised); color:var(--muted); border-color:var(--border); }
+
+.chat-panel { position: relative; }
+.codex-gate { position: absolute; inset: 42px 0 0; z-index: 3; display: grid; place-items: center; overflow: auto; padding: clamp(12px, 4%, 30px); background: color-mix(in srgb,var(--surface) 89%,transparent); backdrop-filter: blur(3px); }
+.codex-card { width: 100%; max-width: 360px; margin: auto; padding: clamp(18px, 5%, 28px); color: var(--fg); background: var(--surface); border: 1px solid var(--border-strong); border-radius: 14px; box-shadow: 0 12px 42px #0003; }
+.codex-mark { display: grid; place-items: center; width: 43px; height: 43px; background: var(--mint); color: #10241c; border-radius: 11px; }
+.codex-card h2 { font-size: 22px; font-weight: 650; line-height: 1.25; margin: 17px 0 8px; }
+.codex-card p { font-size: 14px; line-height: 1.55; margin: 0 0 20px; }
+.codex-action { display: flex; width: 100%; min-height: 40px; align-items: center; justify-content: center; gap: 8px; padding: 9px 15px; border: 0; border-radius: 7px; background: var(--mint); color: #10241c; text-decoration: none; font-weight: 650; }
+.codex-action:focus-visible, .codex-code button:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+.codex-code { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; border: 1px solid var(--border-strong); border-radius: 7px; padding: 10px 12px; margin-bottom: 12px; }
+.codex-code strong { font: 600 20px/1.4 ui-monospace,monospace; letter-spacing: .08em; user-select: all; }
+.codex-code button { text-decoration: underline; font-size: 12px; }
+.codex-card small { display: block; text-align: center; margin-top: 11px; }
+.codex-card .codex-error { border-left: 2px solid var(--selected); padding-left: 9px; }

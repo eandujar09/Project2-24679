@@ -5,14 +5,16 @@ Import the sample bracket, click a face, describe a load or support, and confirm
 ## Start the reviewer edition
 
 1. Extract the reviewer ZIP and open a terminal in the folder containing this file. The ZIP includes the built interface. For a **source checkout**, build it once with `npm ci` followed by `npm run build:studio` (Node 20.19+ or 22.12+).
-2. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and the [OpenAI Codex CLI](https://developers.openai.com/codex/cli/). Run `codex login` and sign in using your own account. If you already use Codex, `codex login status` checks the terminal sign-in. Chat requires internet and uses your account's allowance.
+2. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and the [OpenAI Codex CLI](https://developers.openai.com/codex/cli/). Chat requires internet and uses your account's allowance.
 3. On macOS, double-click **Start Local Reviewer.command**, or use the following command from the extracted folder on any supported platform. This command installs the local dependencies, including the STEP geometry library, into a uv-managed Python 3.12 environment.
 
    ```sh
    uv run --no-project --python 3.12 --with-requirements requirements-reviewer.txt -m gradio_app.reviewer
    ```
 
-4. When the terminal says the server is running, open **[Simulation Studio on this computer](http://127.0.0.1:7861/)**. Leave the terminal open while reviewing. Ctrl+C stops the app. If the port is occupied, append `--port 7862` and open that port instead.
+4. When the terminal says the server is running, open **[Simulation Studio on this computer](http://127.0.0.1:7861/)**. **In the chat panel, choose Sign in with Codex.** Copy the one-time code, choose **Open OpenAI sign-in**, and enter the code on OpenAI’s page. Return to Studio after approving. If your account requires it, enable device-code sign-in in ChatGPT security settings or contact your workspace admin. Studio asks even if the desktop Codex app is already signed in. Refreshing the same tab keeps your approved session. Stopping the local server clears its temporary sign-in.
+
+   Leave the terminal open while reviewing. Ctrl+C stops the app. If the port is occupied, append `--port 7862` and open that port instead.
 
 ## A bracket setup to try
 

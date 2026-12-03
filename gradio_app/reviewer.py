@@ -1,37 +1,41 @@
 """Run Simulation Studio on loopback with the reviewer's Codex login."""
 import argparse
 import base64
+from contextlib import asynccontextmanager
 from pathlib import Path
 import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 
-from fastapi import FastAPI
-from fastapi.responses import FileResponse
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import FileResponse, JSONResponse
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 import uvicorn
 
 from .backend import Workspace
 from .chat_state import ChatWorkspace
+from .reviewer_auth import FILE_STORE, ReviewerSignIn
 from .studio import STATIC, install_studio
 
 
 class CodexCLIModel:
+    def __init__(self, sign_in):
+        self.sign_in = sign_in
+
     def complete(self, session, prompt):
-        return self._reply(prompt)
+        return self._reply(session, prompt)
 
     def complete_visual(self, session, prompt, frame):
-        return self._reply(prompt, frame['image'])
+        return self._reply(session, prompt, frame['image'])
 
-    def _reply(self, prompt, image=None):
+    def _reply(self, session, prompt, image=None):
+        env = self.sign_in.chat_environment(session.id)
         codex = shutil.which('codex')
         if not codex:
-            raise ValueError('Install the OpenAI Codex CLI, run `codex login` in a terminal, then try again.')
+            raise ValueError('Install the OpenAI Codex CLI, then try again.')
         with TemporaryDirectory(prefix='studio-codex-') as directory:
             output = Path(directory) / 'reply.txt'
-            # Use the CLI's existing authentication. Do not load project/user
-            # configuration or forward a provider credential to the browser.
-            command = [codex, 'exec', '--ignore-user-config', '--ephemeral', '--skip-git-repo-check',
+            command = [codex, '-c', FILE_STORE, 'exec', '--ignore-user-config', '--ephemeral', '--skip-git-repo-check',
                        '--sandbox', 'read-only', '--disable', 'shell_tool', '--disable', 'unified_exec',
                        '--disable', 'hooks', '--disable', 'plugins', '-c', 'web_search="disabled"',
                        '-c', 'model_reasoning_effort="low"', '--output-last-message', str(output)]
@@ -40,7 +44,7 @@ class CodexCLIModel:
                 screenshot.write_bytes(base64.b64decode(image.split(',', 1)[1], validate=True))
                 command.extend(['--image', str(screenshot)])
             try:
-                proc = subprocess.run([*command, '-'], input=prompt, cwd=directory, capture_output=True,
+                proc = subprocess.run([*command, '-'], input=prompt, env=env, cwd=directory, capture_output=True,
                                       text=True, encoding='utf-8', errors='replace', timeout=150)
             except subprocess.TimeoutExpired as exc:
                 raise ValueError('Codex timed out. Your confirmed CAD setup is saved. Try your message again.') from exc
@@ -48,15 +52,33 @@ class CodexCLIModel:
                 diagnostics = proc.stderr.lower()
                 if 'unexpected argument' in diagnostics or 'unknown feature' in diagnostics:
                     raise ValueError('Update the Codex CLI, then retry your message.')
-                raise ValueError('Codex could not return a reply. Check `codex login status`, your internet connection, and your account usage limit. Your confirmed setup is saved.')
+                raise ValueError('Codex could not return a reply. Check your internet connection and Codex usage limit. Your confirmed setup is saved.')
             return output.read_text(encoding='utf-8')
 
 
 def build_reviewer(data_dir, model=None):
-    server = FastAPI()
+    sign_in = ReviewerSignIn()
+
+    @asynccontextmanager
+    async def lifespan(app):
+        try:
+            yield
+        finally:
+            sign_in.close()
+
+    server = FastAPI(lifespan=lifespan)
     server.add_middleware(TrustedHostMiddleware, allowed_hosts=['127.0.0.1', 'localhost', '[::1]'])
     service = ChatWorkspace(Workspace(data_dir), reviewer_mode=True)
-    install_studio(server, service, model or CodexCLIModel())
+    install_studio(server, service, model or CodexCLIModel(sign_in), chat_connected=sign_in.connected)
+
+    @server.api_route('/api/studio/sessions/{sid}/codex-login', methods=['GET', 'POST'])
+    def codex_login(sid: str, request: Request):
+        try:
+            service.existing(sid)
+        except ValueError as exc:
+            raise HTTPException(404, str(exc)) from exc
+        result = sign_in.start(sid) if request.method == 'POST' else sign_in.status(sid)
+        return JSONResponse(result, headers={'Cache-Control': 'no-store'})
 
     root = Path(__file__).resolve().parents[1]
     evidence = {'mechanical': root / 'examples/simple-bracket/verified-demo.json',
@@ -66,7 +88,6 @@ def build_reviewer(data_dir, model=None):
 
     @server.get('/review/examples/{name}', include_in_schema=False)
     def example(name: str):
-        from fastapi import HTTPException
         if name not in evidence:
             raise HTTPException(404)
         return FileResponse(evidence[name], filename=evidence[name].name if name == 'bracket' else None)

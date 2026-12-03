@@ -61,7 +61,7 @@ class ViewportResponse(BaseModel):
     error: str | None = Field(default=None, max_length=500)
 
 
-def install_studio(server, service, chat_model=None):
+def install_studio(server, service, chat_model=None, *, chat_connected=None):
     agent = ChatAgent(service, chat_model)
     api = APIRouter(prefix='/api/studio')
     executor = ThreadPoolExecutor(max_workers=4, thread_name_prefix='studio-chat')
@@ -122,6 +122,7 @@ def install_studio(server, service, chat_model=None):
                             downloads.append({'url': url, 'label': label, 'filename': Path(s.result[key]).name})
             return {'context': context, 'viewer': viewer, 'messages': messages,
                     'reviewerMode': service.reviewer_mode, 'chatModel': s.chat_model,
+                    'codexSignInRequired': chat_connected is not None and not chat_connected(sid),
                     'chatModels': ([{'id': 'codex', 'label': 'Codex · your account', 'available': True}]
                                    if service.reviewer_mode else choices()),
                     'busy': s.busy or s.running or sid in active, 'proposalToken': proposal_token(s),
@@ -147,6 +148,8 @@ def install_studio(server, service, chat_model=None):
     def start_turn(sid, text, request_id, token=None):
         with service.lock:
             s = existing(sid)
+            if chat_connected is not None and not chat_connected(sid):
+                raise HTTPException(401, 'Sign in to Codex in the chat panel first.')
             if request_id in accepted.setdefault(sid, set()):
                 return
             if s.busy or s.running or sid in active:

@@ -5,6 +5,7 @@ import remarkGfm from 'remark-gfm';
 import { CustomIcon as Icon } from './vendor/zoo/CustomIcon';
 import { ActionButton, ChatBubble, Composer, LayoutPanelHeader, WelcomeItem } from './vendor/zoo/Presentation';
 import { Viewport } from './Viewport';
+import { CodexSignIn } from './CodexSignIn';
 import { request } from './api';
 import { copyText, requestId } from './browser';
 import { conditionTypes, conditionSummary } from '../boundaries/conditions';
@@ -221,7 +222,7 @@ function App() {
       {chatOpen && <><div className="split-handle" role="separator" aria-label="Resize chat panel" aria-orientation="vertical" aria-valuemin={30} aria-valuemax={72} aria-valuenow={Math.round(split)} tabIndex={0} onPointerDown={beginResize} onKeyDown={e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); setSplit(s => Math.max(30, Math.min(72, s + (e.key === 'ArrowRight' ? 2 : -2)))); } }}/>
       <section className="chat-panel" aria-label="Simulation assistant" style={{ flex: `${100 - split} 1 0%` }}>
         <LayoutPanelHeader icon="sparkles" title="Simulation assistant" onClose={() => setChatOpen(false)}><button className="icon-button small" aria-label="New conversation" title="New conversation" disabled={busy} onClick={() => setDialog('clear')}><Icon name="plus" width={16}/></button></LayoutPanelHeader>
-        <div className="chat-scroll" ref={scroll} onScroll={e => { const el = e.currentTarget; scrollPinned.current = el.scrollHeight - el.scrollTop - el.clientHeight < 90; }}>
+        <div className="chat-scroll" aria-hidden={snapshot?.codexSignInRequired || undefined} inert={snapshot?.codexSignInRequired || undefined} ref={scroll} onScroll={e => { const el = e.currentTarget; scrollPinned.current = el.scrollHeight - el.scrollTop - el.clientHeight < 90; }}>
           <div className={`conversation ${hasConversation ? '' : 'welcome-conversation'}`}>
             {!hasConversation ? <div className="zoo-welcome px-4 py-3"><div className="assistant-emblem"><Icon name="sparkles" width={34} height={34}/></div><h2 className="text-lg font-semibold my-2">Let’s set up your simulation.</h2><p className="text-2 text-sm">{hasModel ? `${c.filename} is ready. Tell me what you want to learn about it.` : 'Bring your CAD model. We’ll work through the setup together, one decision at a time.'}</p><WelcomeItem graphic={<div className="welcome-graphic"><Icon name="model" width={32}/></div>} heading="Start with your model"><p>Import a STEP file and select the faces you want to discuss.</p></WelcomeItem><WelcomeItem graphic={<div className="welcome-graphic violet"><Icon name="plane" width={32}/></div>} heading="See exactly what I mean"><p>{c?.interactionMode === 'autonomous' ? 'I’ll identify faces and work through the setup, asking when essential details are missing.' : 'I’ll highlight proposed faces, explain assumptions, and ask you to confirm.'}</p></WelcomeItem><WelcomeItem graphic={<div className="welcome-graphic mint"><Icon name="beaker" width={32}/></div>} heading={reviewer ? 'Try the sample bracket' : 'From setup to results'}><p>{reviewer ? <><a href="/review/examples/bracket" download>Download the STEP file</a>, then choose Import CAD. Recorded Ansys runs are in Results.</> : 'Run an Ansys analysis, compare meshes, and explore the result plots here.'}</p></WelcomeItem><div className="starter-prompts">{['Help me set up an analysis', 'Where should I apply a load?', 'Compare mesh sizes'].map(text => <button disabled={!hasModel || busy} key={text} onClick={() => send(text)}>{text}<Icon name="arrowShortRight" width={16}/></button>)}</div></div>
               : messages.map((m, i) => <MessageCard key={m.id || `${c.modelId}-${i}`} message={m} onCopyError={setError} onChoose={chooseAnswers} busy={busy} currentQuestion={c?.question}/>)}
@@ -230,12 +231,13 @@ function App() {
             {!!snapshot?.downloads.length && <div className="chat-downloads">{snapshot.downloads.map(d => <a key={d.url} href={d.url} download={d.filename}><Icon name="download" width={16}/>{d.label}</a>)}</div>}
           </div>
         </div>
-        <div className="chat-composer"><Composer value={message} onChange={setMessage} onSend={() => send()} busy={busy || !connected || !snapshot} selected={selected} onImport={importModel} inputRef={input}
+        <div className="chat-composer" aria-hidden={snapshot?.codexSignInRequired || undefined} inert={snapshot?.codexSignInRequired || undefined}><Composer value={message} onChange={setMessage} onSend={() => send()} busy={busy || !connected || !snapshot} selected={selected} onImport={importModel} inputRef={input}
           chatModel={snapshot?.chatModel || 'opencode'} chatModels={snapshot?.chatModels || []}
           onModelChange={model => setPreferences(model === 'qwen-mechanical' ? 'guided' : c?.interactionMode || 'guided', model === 'qwen-mechanical' ? false : !!c?.visualAssistance?.enabled, model)}
           mode={c?.interactionMode || 'guided'} visualEnabled={!!c?.visualAssistance?.enabled}
           onModeChange={mode => setPreferences(mode, !!c?.visualAssistance?.enabled)}
           onVisualChange={visual => setPreferences(c?.interactionMode || 'guided', visual)}/></div>
+        {snapshot?.codexSignInRequired && <CodexSignIn key={c.sessionId} sessionId={c.sessionId}/>}
       </section></>}
       <nav className="right-rail" aria-label="Assistant panels"><IconButton name="sparkles" label="Toggle assistant" active={chatOpen} onClick={() => setChatOpen(!chatOpen)}/></nav>
     </div>
