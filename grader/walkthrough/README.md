@@ -1,16 +1,35 @@
-# A user sets up an L-bracket in plain language
+# Try the L-bracket demo
 
-**Recorded December 3, 2026 · Local grader edition · Codex.** A user wanted to know how far the tip would deflect. Studio helped them turn two descriptions of the part into confirmed boundary conditions. The [original STEP file](sharp-asymmetric-corner-bracket.step) and [15-message transcript and final state](session.json) are included.
+[Download the STEP bracket](https://github.com/eandujar09/Project2-24679/raw/refs/heads/submission/functional-prototype/grader/walkthrough/sharp-asymmetric-corner-bracket.step?download=1). Open Simulation Studio, choose **Import CAD**, and select the file. If Studio asks for the analysis type, choose **Mechanical**. [Launch instructions](../)
 
-![Two views of the imported bracket. The broad underside of the long leg is fixed, and a 50 N force points in negative X from the short tip.](conditions.svg)
+**1. Tell Studio how the bracket is held.**
 
-*Views reconstructed from the imported eight-face geometry and the saved conditions.*
+```text
+Fix the broad outside face of the long leg.
+```
 
-| Try the same interaction | What to look for |
-| --- | --- |
-| Import the STEP file and ask to fix the outside of the long side. | Studio proposes a fixed support on **Face 1**. Inspect the highlight before choosing **Confirm**. |
-| Ask for a negative-X load on the free end of the short side. Leave out the magnitude. | Studio identifies **Face 5** and asks how much force to apply. In the recording, the user answered “what?” and Studio rephrased the question as “How hard should I push on the tip of the short leg, in newtons?” |
-| Reply “like 50” and confirm the proposal. | The saved force is **(−50, 0, 0) N** in global coordinates. The support and force both appear in the setup. |
-| Request structural steel, no gravity and tip deflection. | The local edition reports the private Ansys worker boundary. The saved record contains two confirmed conditions, an unset material, zero execution attempts and no displacement result. |
+Check the highlighted surface, then click **Confirm**.
 
-The same physical request may produce different wording on replay. Compare the selected faces, units, force vector and saved state. [Separate measured Ansys results](../../PROTOTYPE_PACKAGE.md#concrete-verification-evidence) are available for the nine-face reference bracket and a Fluent water-flow case.
+**2. Tell Studio where to push.**
+
+```text
+Push the free end of the short leg in the negative X direction.
+```
+
+**3. When Studio asks how hard, reply with the force.**
+
+```text
+50 N.
+```
+
+Check the force arrow and click **Confirm**. Open **Simulation setup** to see the saved support and the 50 N load.
+
+**Optional: ask for a solve.**
+
+```text
+Use structural steel, ignore gravity, and tell me how far the tip deflects.
+```
+
+The local grader edition explains that the Ansys solver runs on the private lab machine. Your setup stays saved.
+
+[Recorded Codex conversation and saved setup](session.json) · [View the confirmed support and load](conditions.svg)
