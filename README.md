@@ -27,4 +27,4 @@ We generated bracket CAD and synthetic setup conversations. Training used 1,683 
 
 ## Supporting infrastructure and documentation
 
-[Prototype source code](https://github.com/eandujar09/Project2-24679/tree/main) · [Grader dependencies](https://github.com/eandujar09/Project2-24679/blob/main/requirements-reviewer.txt) · [Host setup and configuration](https://github.com/eandujar09/Project2-24679/blob/main/docs/SETUP.md) · [Reproduce the fine-tuning experiment](https://github.com/eandujar09/Project2-24679/tree/main/experiments) · [Run the package checks](https://github.com/eandujar09/Project2-24679/blob/main/grader/VERIFICATION.md)
+[Prototype source code](https://github.com/eandujar09/Project2-24679/tree/main) · [Grader dependencies](https://github.com/eandujar09/Project2-24679/blob/main/requirements-reviewer.txt) · [Host setup and configuration](https://github.com/eandujar09/Project2-24679/blob/main/docs/SETUP.md) · [Reproduce the fine-tuning experiment](https://github.com/eandujar09/Project2-24679/tree/main/experiments)
