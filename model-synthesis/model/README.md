@@ -2,7 +2,7 @@
 
 [Model card and downloadable LoRA adapter on Hugging Face](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora)
 
-**Artifact:** [Fine-tuned LoRA adapter](adapter/adapter_model.safetensors) · [PEFT configuration](adapter/adapter_config.json) · [training record](training-record.json) · [hosted integration record](studio-integration.json)
+**Artifact:** [Fine-tuned LoRA adapter](adapter/adapter_model.safetensors) · [PEFT configuration](adapter/adapter_config.json) · [training record](training-record.json)
 
 The student model proposes one structured reply or tool call at a time for guided static structural setup. Its input combines the user’s message, CAD face descriptors, selected faces, confirmed conditions, pending proposals, and prior tool observations. Studio validates the proposed action and asks for approval before changing a condition. The user decides whether the physical assumptions are appropriate.
 
@@ -26,6 +26,6 @@ These scores compare original and fine-tuned Qwen using the training runtime. Th
 
 ## How it worked in Studio
 
-The team merged the adapter into the base and quantized it to Q4_K_M for the lab machine. Studio identifies the expected model and tokenizer, sends the current state to a loopback Ollama service, and routes the returned decision through the shared approval and tool code. In the saved hosted session Qwen proposed and saved a fixed support on Face 7. It later guessed what “downward” meant and failed to complete the intended force sequence. The integration record shows the user prompt, response and saved conditions after each turn. The quantized deployment has this integration evidence and no separate 32-task benchmark. [Implementation](../../gradio_app/qwen_model.py) · [Deployment identity](deployment.json) · [Host configuration](../../docs/TRAINED_QWEN.md)
+The team merged the adapter into the base and quantized it to Q4_K_M for the lab machine. Studio identifies the expected model and tokenizer, sends the current state to a loopback Ollama service, and routes the returned decision through the shared approval and tool code. The 32-task benchmark used the training runtime. The quantized deployment has not been separately benchmarked on those tasks. [Implementation](../../gradio_app/qwen_model.py) · [Deployment identity](deployment.json) · [Host configuration](../../docs/TRAINED_QWEN.md)
 
 Use this model for supervised trials of guided Mechanical setup. Vision, Fluent and thermal setup are outside its trained scope. A qualified user should review geometry, loads, constraints and interpretation before relying on an analysis.

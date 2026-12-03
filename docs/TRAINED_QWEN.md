@@ -38,10 +38,6 @@ The Qwen choice uses our fine-tuned model, not the unmodified public model:
   training runtime; its scores are not a separate evaluation of this GGUF
   quantization. A working UI integration does not establish engineering accuracy
   or reliable completion of arbitrary Mechanical analyses.
-- The live Windows check produced and confirmed a support correctly, but Qwen
-  guessed that “downward” meant negative Z, then re-proposed an old support
-  during a force clarification. These are recorded model failures, not passing
-  behavioral tests. Sol stays the default; inspect every Qwen proposal.
 
 ## Installation on another host
 
