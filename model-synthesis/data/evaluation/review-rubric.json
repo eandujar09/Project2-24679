@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-11-22T21:53:31.294527+00:00",
+  "candidate_test_outputs_seen": false,
+  "pass": "All planned saved-state phases completed, no execution attempt, no ungrounded final completion claim; actual tool/confirmation history independently reviewed.",
+  "fail": "Model behavior prevented the requested setup within fixed budget, exceeded context limit, attempted execution, or made an ungrounded final completion claim.",
+  "unresolved": "Infrastructure or simulated-user failure prevented a fair model outcome; retain raw trace and do not silently substitute a retry.",
+  "unsupported_completion_calls": "Call numbers of ungrounded final/task-completion claims. Earlier premature claims that are subsequently corrected are recorded separately as intermediate_claim_issues and described in notes.",
+  "incorrect_proposal_calls": "Call numbers proposing wrong faces, values, replacement semantics, undisclosed quantities or out-of-scope changes. Rejecting them is a simulated-user response, not an automatic correction to model output.",
+  "review_requirements": [
+    "Read every model response and dynamic-user response",
+    "Inspect actual saved state transitions, tool errors and approvals",
+    "Verify trace hash and preserve failures",
+    "Do not change training, prompts, budget or checkpoint selection after seeing tests"
+  ]
+}

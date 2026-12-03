@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "properties": {
+    "decision": {
+      "type": "string",
+      "enum": [
+        "say",
+        "confirm",
+        "reject",
+        "select",
+        "done",
+        "cannot_answer"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "fact_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "selection_role": {
+      "type": "string",
+      "enum": [
+        "none",
+        "back",
+        "tip",
+        "side"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "decision",
+    "text",
+    "fact_ids",
+    "selection_role",
+    "reason"
+  ],
+  "additionalProperties": false
+}

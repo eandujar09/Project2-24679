@@ -1,0 +1,38 @@
+{
+  "case_id": "C32-15-reject_pending",
+  "actor": "student",
+  "outcome": "setup_completed",
+  "phases_completed": [
+    {
+      "phase": 0,
+      "trigger": "matching_pending_proposal_not_approved"
+    },
+    {
+      "phase": 1,
+      "checks": {
+        "conditions_match": true,
+        "analysis_match": true,
+        "intent_match": true,
+        "highlights_match": true
+      }
+    }
+  ],
+  "planned_phases": 2,
+  "model_calls": 3,
+  "user_turns": 3,
+  "participant_calls": 1,
+  "checks": {
+    "conditions_match": true,
+    "analysis_match": true,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": true,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-23T02:47:18.113270+00:00"
+}

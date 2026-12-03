@@ -1,0 +1,15 @@
+{
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter_step": 3366,
+  "adapter_sha256": "fc8b47529ad5c81f3b95cf2cfd42e8862413d37e82af61bb6cdd2d4d18079945",
+  "merge_dtype": "float32",
+  "saved_dtype": "float16",
+  "projection": "mechanical-student-v6-explicit-proposals",
+  "llama_cpp_revision": "44d50873b56b568c28ef2ad8d6445069feaa9fbd",
+  "model": "studio-qwen-mechanical:20261123-step3366-q4km",
+  "digest": "5dee307ac8968537e7630a61594b005ad58f42df09fad6a8012d145e3233759b",
+  "gguf_sha256": "174a96202aa3049041e737e4bb4d225dac30de088382decd43584dee3b9156eb",
+  "quantization": "Q4_K_M",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+}

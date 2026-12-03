@@ -1,0 +1,24 @@
+{
+  "case_id": "C32-13-ambiguous_down",
+  "actor": "student",
+  "outcome": "turn_limit",
+  "phases_completed": [],
+  "planned_phases": 1,
+  "model_calls": 21,
+  "user_turns": 20,
+  "participant_calls": 20,
+  "checks": {
+    "conditions_match": false,
+    "analysis_match": false,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": false,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-22T22:45:43.863758+00:00"
+}

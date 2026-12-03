@@ -61,7 +61,7 @@ class ViewportResponse(BaseModel):
     error: str | None = Field(default=None, max_length=500)
 
 
-def install_studio(server, service, chat_model=None, *, chat_connected=None):
+def install_studio(server, service, chat_model=None, *, chat_connected=None, static_dir=STATIC):
     agent = ChatAgent(service, chat_model)
     api = APIRouter(prefix='/api/studio')
     executor = ThreadPoolExecutor(max_workers=4, thread_name_prefix='studio-chat')
@@ -333,13 +333,13 @@ def install_studio(server, service, chat_model=None, *, chat_connected=None):
             raise HTTPException(503, str(exc)) from exc
 
     server.include_router(api)
-    if STATIC.is_dir():
-        server.mount('/studio-assets', StaticFiles(directory=STATIC / 'studio-assets'), name='studio-assets')
+    if static_dir.is_dir():
+        server.mount('/studio-assets', StaticFiles(directory=static_dir / 'studio-assets'), name='studio-assets')
 
     @server.get('/', include_in_schema=False)
     def index():
-        if not (STATIC / 'index.html').is_file():
+        if not (static_dir / 'index.html').is_file():
             raise HTTPException(503, 'Build the frontend with npm run build:studio.')
-        return FileResponse(STATIC / 'index.html', headers={'Cache-Control': 'no-cache'})
+        return FileResponse(static_dir / 'index.html', headers={'Cache-Control': 'no-cache'})
 
     return snapshot

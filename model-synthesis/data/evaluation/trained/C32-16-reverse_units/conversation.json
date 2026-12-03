@@ -1,0 +1,71 @@
+[
+  {
+    "id": "d92ef780c1e640ea852fd61e020382cf",
+    "role": "assistant",
+    "content": "Is this a mechanical, heat transfer, or fluid dynamics simulation?",
+    "details": "Opened **C32-16.step** with 10 original CAD faces.",
+    "question": {
+      "modelId": "056d6371b4e14ad5a1c75717cd86e4d0",
+      "choices": [
+        {
+          "label": "Mechanical",
+          "value": "Mechanical",
+          "id": "0"
+        },
+        {
+          "label": "Heat transfer",
+          "value": "Heat transfer",
+          "id": "1"
+        },
+        {
+          "label": "Fluid dynamics",
+          "value": "Fluid dynamics",
+          "id": "2"
+        }
+      ],
+      "multiple": false
+    }
+  },
+  {
+    "id": "55b6c466a5df484a9b1dfc8410ed465f",
+    "role": "user",
+    "content": "I've got the sign backwards. Make the existing force point the other way, with the same strength and on the same face. Leave everything else alone. Save changes with my confirmation. Do not execute code or run a solver."
+  },
+  {
+    "id": "6b0e837129ae45b8b6ccb98485940980",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **total force** on **Face 8 (highlighted in violet)**, in global coordinates: **X = 0.0 N, Y = 0.0 N, Z = 333.0 N**.",
+    "details": "Propose reversing the existing force from −333 N to +333 N on the same face. Keep everything else unchanged; no code or solver will run.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"056d6371b4e14ad5a1c75717cd86e4d0\",\n  \"revision\": 7,\n  \"face_key\": \"python-ocp-v1:face:8\",\n  \"kind\": \"force\",\n  \"values\": {\n    \"x\": 0.0,\n    \"y\": 0.0,\n    \"z\": 333.0\n  },\n  \"record_id\": \"5c4fb134-646b-4f71-ac65-e9c7248309dd\"\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "f48b2efc303141bf973b5ab651391fb0",
+    "role": "user",
+    "content": "Confirm"
+  },
+  {
+    "id": "abfc2dbab8b844febe5e9a0800071efc",
+    "role": "assistant",
+    "content": "Saved: force reversed to +333 N on the same face. Everything else is unchanged. No code or solver was run."
+  },
+  {
+    "id": "5151742a4fe144d4a19b71962fce1763",
+    "role": "user",
+    "content": "Sorry, the number I meant is 0.666 kilonewtons. Keep the direction we just changed to and the same loaded surface."
+  },
+  {
+    "id": "269fb2595cc6421f8fcbc4c834864623",
+    "role": "assistant",
+    "content": "**Please confirm this proposal.**\n\nApply **total force** on **Face 8 (highlighted in violet)**, in global coordinates: **X = 0.0 N, Y = 0.0 N, Z = 666.0 N**.",
+    "details": "Propose changing the existing force to 666 N in global +Z on the same face. Keep everything else unchanged. No code or solver will run.\n\nExact proposed action:\n```json\n{\n  \"model_id\": \"056d6371b4e14ad5a1c75717cd86e4d0\",\n  \"revision\": 14,\n  \"face_key\": \"python-ocp-v1:face:8\",\n  \"kind\": \"force\",\n  \"values\": {\n    \"x\": 0.0,\n    \"y\": 0.0,\n    \"z\": 666.0\n  },\n  \"record_id\": \"5c4fb134-646b-4f71-ac65-e9c7248309dd\"\n}\n```\n\nNothing is applied or executed until you confirm this exact proposal."
+  },
+  {
+    "id": "3f28f1f3d5594faab34f9d086e6cecc8",
+    "role": "user",
+    "content": "Confirm"
+  },
+  {
+    "id": "0244a19b05714513a1cee8fe9ed86ae9",
+    "role": "assistant",
+    "content": "Saved: force is now 0.666 kN (666 N) in global +Z on the same face. Everything else is unchanged. No code or solver was run."
+  }
+]

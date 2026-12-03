@@ -1,11 +1,11 @@
-# Simulation Studio — prototype package
+# Hosted prototype and recorded solver evidence
 
 **Date:** November 15, 2026\
 **Status:** working research prototype reconciled with the deployed Windows app\
 **Source:** [`feat/simulation-studio-demo`](https://github.com/eandujar09/Project2-24679/tree/feat/simulation-studio-demo)\
 **Live demo:** [Studio over Tailscale](http://100.88.230.43:7860/) (private access required)
 
-This document is the starting point for inspecting the Project 2 prototype. The repository contains its source, demo CAD, analysis examples, dependencies, tests and recorded evidence.
+This is the November record of the team-hosted prototype. For the December functional submission, start with the [submission index](SUBMISSION.md) or the [locally deployed grader edition](grader/). The repository contains its source, demo CAD, analysis examples, dependencies, tests and recorded evidence.
 
 ## The prototype
 
@@ -99,7 +99,3 @@ A major unresolved issue is whether a plausible, converged setup represents the 
 - **Live app:** the host must be awake and running Studio; reviewers need authorized Tailscale access and the demo login separately. `127.0.0.1` refers to their own device, not the shared demo.
 - **Without VPN/Ansys:** inspect this document, source, screenshots and outputs, download the bracket, and run unlicensed checks or the synthetic UI fixture in [Setup](docs/SETUP.md).
 - **Offline:** a source archive of this branch contains the document, figures, code and examples. It excludes credentials, installed environments, Ansys and live CAD databases. Real solver runs need the documented external software and licenses.
-
-## Artifact preparation
-
-Codex assisted with source recovery, checks, evidence collection and technical documentation. The assignment's skill comparison, independent check and reflective brief are separate from this technical artifact.

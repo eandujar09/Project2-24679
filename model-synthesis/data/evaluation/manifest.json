@@ -1,0 +1,4414 @@
+{
+  "version": "correction-evaluation-032-fresh-phrasing-face-order-v1",
+  "created_at": "2026-11-22T21:10:36.135114+00:00",
+  "geometries": [
+    {
+      "id": "C32-13",
+      "serial": 13,
+      "family": "filleted_l",
+      "split": "evaluation",
+      "reach_mm": 131.0,
+      "height_mm": 91.2,
+      "width_mm": 42.800000000000004,
+      "thickness_mm": 9.600000000000001,
+      "radius_mm": 5.61,
+      "role_predicates": {
+        "back": {
+          "axis": 0,
+          "coordinate": 0,
+          "area": 3903.3600000000006
+        },
+        "tip": {
+          "axis": 0,
+          "coordinate": 131.0,
+          "area": 410.8800000000001,
+          "centroid_z": 4.800000000000001
+        }
+      },
+      "back_description": "the whole flat outside back face at X=0 mm, excluding any hole walls",
+      "tip_description": "the flat free-end face at X=131 mm, centered at Z=4.8 mm",
+      "side_description": "the whole large flat side face at Y=0 mm",
+      "step": "cad/C32-13.step",
+      "sha256": "ed4395b0c818b9f7a92c7f964741ca14c2eb9619d88aeee893a300e023802df2",
+      "faces": [
+        {
+          "key": "python-ocp-v1:face:1",
+          "index": 1,
+          "areaMm2": 377.16076443409395,
+          "centroidMm": [
+            11.63856307701921,
+            21.4,
+            11.63856307701663
+          ],
+          "triangleCount": 18,
+          "surfaceType": "Cylinder",
+          "boundsMm": [
+            [
+              9.6,
+              0.0,
+              9.6
+            ],
+            [
+              15.21,
+              42.8,
+              15.21
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:2",
+          "index": 2,
+          "areaMm2": 5606.799999999999,
+          "centroidMm": [
+            65.5,
+            21.4,
+            0.0
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              131.0,
+              42.8,
+              0.0
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:3",
+          "index": 3,
+          "areaMm2": 2047.7139704617382,
+          "centroidMm": [
+            42.09876512088472,
+            0.0,
+            22.264401246890294
+          ],
+          "triangleCount": 13,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              131.0,
+              0.0,
+              91.2
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:4",
+          "index": 4,
+          "areaMm2": 3903.359999999999,
+          "centroidMm": [
+            0.0,
+            21.4,
+            45.6
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              42.8,
+              91.2
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:5",
+          "index": 5,
+          "areaMm2": 410.8799999999999,
+          "centroidMm": [
+            131.0,
+            21.4,
+            4.8
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              131.0,
+              0.0,
+              0.0
+            ],
+            [
+              131.0,
+              42.8,
+              9.6
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:6",
+          "index": 6,
+          "areaMm2": 3252.3720000000003,
+          "centroidMm": [
+            9.6,
+            21.4,
+            53.205
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.6,
+              0.0,
+              15.21
+            ],
+            [
+              9.6,
+              42.8,
+              91.2
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:7",
+          "index": 7,
+          "areaMm2": 2047.7139704617382,
+          "centroidMm": [
+            42.09876512088472,
+            42.8,
+            22.264401246890294
+          ],
+          "triangleCount": 13,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              42.8,
+              0.0
+            ],
+            [
+              131.0,
+              42.8,
+              91.2
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:8",
+          "index": 8,
+          "areaMm2": 4955.811999999999,
+          "centroidMm": [
+            73.105,
+            21.4,
+            9.6
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              15.21,
+              0.0,
+              9.6
+            ],
+            [
+              131.0,
+              42.8,
+              9.6
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:9",
+          "index": 9,
+          "areaMm2": 410.8799999999999,
+          "centroidMm": [
+            4.8,
+            21.4,
+            91.20000000000002
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              91.2
+            ],
+            [
+              9.6,
+              42.8,
+              91.2
+            ]
+          ]
+        }
+      ],
+      "roles": {
+        "back": "python-ocp-v1:face:4",
+        "tip": "python-ocp-v1:face:5",
+        "side": "python-ocp-v1:face:3"
+      },
+      "geometry_checks": {
+        "valid_before": true,
+        "valid_roundtrip": true,
+        "single_solid": true,
+        "unique_roles": true,
+        "prior_geometry_disjoint": true
+      },
+      "original_step_sha256": "f65933a4b10b741aa20e8dc2d8a94425b7fa94e40dd38c37237c6e54a2f5a344",
+      "original_roles": {
+        "back": "python-ocp-v1:face:7",
+        "tip": "python-ocp-v1:face:2",
+        "side": "python-ocp-v1:face:8"
+      },
+      "face_order_check": {
+        "permutation": [
+          3,
+          0,
+          7,
+          6,
+          1,
+          4,
+          8,
+          2,
+          5
+        ],
+        "attempt": 1,
+        "volume_mm3": 87642.15793576255,
+        "geometry_unchanged": true,
+        "valid_roundtrip": true,
+        "all_role_face_numbers_changed": true,
+        "host_face_mapping_unchanged": true
+      }
+    },
+    {
+      "id": "C32-14",
+      "serial": 14,
+      "family": "perforated_l",
+      "split": "evaluation",
+      "reach_mm": 133.1,
+      "height_mm": 92.5,
+      "width_mm": 43.5,
+      "thickness_mm": 9.700000000000001,
+      "radius_mm": 5.680000000000001,
+      "role_predicates": {
+        "back": {
+          "axis": 0,
+          "coordinate": 0,
+          "area": 3945.898820769922
+        },
+        "tip": {
+          "axis": 0,
+          "coordinate": 133.1,
+          "area": 421.95000000000005,
+          "centroid_z": 4.8500000000000005
+        }
+      },
+      "hole_radius_mm": 3.52,
+      "back_description": "the whole flat outside back face at X=0 mm, excluding any hole walls",
+      "tip_description": "the flat free-end face at X=133.1 mm, centered at Z=4.85 mm",
+      "side_description": "the whole large flat side face at Y=0 mm",
+      "step": "cad/C32-14.step",
+      "sha256": "2b70812fc1d5b9acfb2ae3a06c13bab8195df6de12a3165bbcc659ca587be00e",
+      "faces": [
+        {
+          "key": "python-ocp-v1:face:1",
+          "index": 1,
+          "areaMm2": 5789.8499999999985,
+          "centroidMm": [
+            66.55,
+            21.75,
+            0.0
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              133.1,
+              43.5,
+              0.0
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:2",
+          "index": 2,
+          "areaMm2": 421.95,
+          "centroidMm": [
+            133.1,
+            21.75,
+            4.85
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              133.1,
+              0.0,
+              0.0
+            ],
+            [
+              133.1,
+              43.5,
+              9.7
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:3",
+          "index": 3,
+          "areaMm2": 214.53307912835393,
+          "centroidMm": [
+            4.85,
+            21.75,
+            39.77500000000023
+          ],
+          "triangleCount": 72,
+          "surfaceType": "Cylinder",
+          "boundsMm": [
+            [
+              0.0,
+              18.23,
+              36.254999999999995
+            ],
+            [
+              9.7,
+              25.27,
+              43.295
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:4",
+          "index": 4,
+          "areaMm2": 214.53307912835393,
+          "centroidMm": [
+            4.85,
+            21.75,
+            72.15000000000023
+          ],
+          "triangleCount": 72,
+          "surfaceType": "Cylinder",
+          "boundsMm": [
+            [
+              0.0,
+              18.23,
+              68.63000000000001
+            ],
+            [
+              9.7,
+              25.27,
+              75.67
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:5",
+          "index": 5,
+          "areaMm2": 421.95,
+          "centroidMm": [
+            4.85,
+            21.75,
+            92.5
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              92.5
+            ],
+            [
+              9.7,
+              43.5,
+              92.5
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:6",
+          "index": 6,
+          "areaMm2": 388.1123564245087,
+          "centroidMm": [
+            11.763999692953497,
+            21.750000000000004,
+            11.763999692950886
+          ],
+          "triangleCount": 18,
+          "surfaceType": "Cylinder",
+          "boundsMm": [
+            [
+              9.7,
+              0.0,
+              9.7
+            ],
+            [
+              15.38,
+              43.5,
+              15.38
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:7",
+          "index": 7,
+          "areaMm2": 3276.8688207699224,
+          "centroidMm": [
+            9.7,
+            21.75,
+            53.89194985865933
+          ],
+          "triangleCount": 78,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.7,
+              0.0,
+              15.38
+            ],
+            [
+              9.7,
+              43.5,
+              92.5
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:8",
+          "index": 8,
+          "areaMm2": 5120.82,
+          "centroidMm": [
+            74.24,
+            21.75,
+            9.7
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              15.38,
+              0.0,
+              9.7
+            ],
+            [
+              133.1,
+              43.5,
+              9.7
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:9",
+          "index": 9,
+          "areaMm2": 2101.153570293206,
+          "centroidMm": [
+            42.782202378429126,
+            0.0,
+            22.549093480031196
+          ],
+          "triangleCount": 13,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              133.1,
+              0.0,
+              92.5
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:10",
+          "index": 10,
+          "areaMm2": 3945.898820769922,
+          "centroidMm": [
+            0.0,
+            21.75,
+            46.05837583206844
+          ],
+          "triangleCount": 78,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              43.5,
+              92.5
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:11",
+          "index": 11,
+          "areaMm2": 2101.153570293206,
+          "centroidMm": [
+            42.782202378429126,
+            43.5,
+            22.549093480031196
+          ],
+          "triangleCount": 13,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              43.5,
+              0.0
+            ],
+            [
+              133.1,
+              43.5,
+              92.5
+            ]
+          ]
+        }
+      ],
+      "roles": {
+        "back": "python-ocp-v1:face:10",
+        "tip": "python-ocp-v1:face:2",
+        "side": "python-ocp-v1:face:9"
+      },
+      "geometry_checks": {
+        "valid_before": true,
+        "valid_roundtrip": true,
+        "single_solid": true,
+        "unique_roles": true,
+        "prior_geometry_disjoint": true
+      },
+      "original_step_sha256": "3558914fef4c8219d25ff6f551181ebd670416f9a195fa2058d9e581533d5b14",
+      "original_roles": {
+        "back": "python-ocp-v1:face:2",
+        "tip": "python-ocp-v1:face:4",
+        "side": "python-ocp-v1:face:5"
+      },
+      "face_order_check": {
+        "permutation": [
+          0,
+          3,
+          7,
+          6,
+          5,
+          9,
+          10,
+          8,
+          4,
+          1,
+          2
+        ],
+        "attempt": 0,
+        "volume_mm3": 90645.02386922216,
+        "geometry_unchanged": true,
+        "valid_roundtrip": true,
+        "all_role_face_numbers_changed": true,
+        "host_face_mapping_unchanged": true
+      }
+    },
+    {
+      "id": "C32-15",
+      "serial": 15,
+      "family": "gusseted_l",
+      "split": "evaluation",
+      "reach_mm": 135.2,
+      "height_mm": 93.8,
+      "width_mm": 44.2,
+      "thickness_mm": 9.8,
+      "radius_mm": 5.75,
+      "role_predicates": {
+        "back": {
+          "axis": 0,
+          "coordinate": 0,
+          "area": 4145.96
+        },
+        "tip": {
+          "axis": 0,
+          "coordinate": 135.2,
+          "area": 433.1600000000001,
+          "centroid_z": 4.9
+        }
+      },
+      "back_description": "the whole flat outside back face at X=0 mm, excluding any hole walls",
+      "tip_description": "the flat free-end face at X=135.2 mm, centered at Z=4.9 mm",
+      "side_description": "the whole large flat side face at Y=0 mm",
+      "step": "cad/C32-15.step",
+      "sha256": "9928a57161c4a24e77af86ae996d408a10f4f0e58d5b073fe0e9e9602420516d",
+      "faces": [
+        {
+          "key": "python-ocp-v1:face:1",
+          "index": 1,
+          "areaMm2": 558.0154263740679,
+          "centroidMm": [
+            48.70983012964891,
+            22.099999999999998,
+            36.957968798767624
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.8,
+              19.16,
+              9.8
+            ],
+            [
+              87.619660259276,
+              25.04,
+              64.115937597504
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:2",
+          "index": 2,
+          "areaMm2": 3173.0822869266767,
+          "centroidMm": [
+            9.8,
+            22.100000000000005,
+            56.01073747046077
+          ],
+          "triangleCount": 6,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.8,
+              0.0,
+              15.55
+            ],
+            [
+              9.8,
+              44.2,
+              93.8
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:3",
+          "index": 3,
+          "areaMm2": 433.1600000000001,
+          "centroidMm": [
+            4.9,
+            22.1,
+            93.79999999999998
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              93.8
+            ],
+            [
+              9.8,
+              44.2,
+              93.8
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:4",
+          "index": 4,
+          "areaMm2": 4864.760397675456,
+          "centroidMm": [
+            77.44736328227262,
+            22.100000000000005,
+            9.8
+          ],
+          "triangleCount": 6,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              15.55,
+              0.0,
+              9.8
+            ],
+            [
+              135.2,
+              44.2,
+              9.8
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:5",
+          "index": 5,
+          "areaMm2": 433.1600000000001,
+          "centroidMm": [
+            135.2,
+            22.1,
+            4.9
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              135.2,
+              0.0,
+              0.0
+            ],
+            [
+              135.2,
+              44.2,
+              9.8
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:6",
+          "index": 6,
+          "areaMm2": 173.05463132300522,
+          "centroidMm": [
+            11.889436308887781,
+            34.620000000000005,
+            11.889436308885136
+          ],
+          "triangleCount": 18,
+          "surfaceType": "Cylinder",
+          "boundsMm": [
+            [
+              9.8,
+              25.04,
+              9.8
+            ],
+            [
+              15.55,
+              44.2,
+              15.55
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:7",
+          "index": 7,
+          "areaMm2": 173.0546313230052,
+          "centroidMm": [
+            11.889436308887785,
+            9.58,
+            11.889436308885134
+          ],
+          "triangleCount": 18,
+          "surfaceType": "Cylinder",
+          "boundsMm": [
+            [
+              9.8,
+              0.0,
+              9.8
+            ],
+            [
+              15.55,
+              19.16,
+              15.55
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:8",
+          "index": 8,
+          "areaMm2": 2155.255273222672,
+          "centroidMm": [
+            43.465673772695936,
+            44.2,
+            22.833819832948716
+          ],
+          "triangleCount": 13,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              44.2,
+              0.0
+            ],
+            [
+              135.2,
+              44.2,
+              93.8
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:9",
+          "index": 9,
+          "areaMm2": 2106.328632029948,
+          "centroidMm": [
+            35.822940107644584,
+            25.04,
+            27.96197473241523
+          ],
+          "triangleCount": 10,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.8,
+              25.04,
+              9.8
+            ],
+            [
+              87.619660259276,
+              25.04,
+              64.115937597504
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:10",
+          "index": 10,
+          "areaMm2": 2155.255273222672,
+          "centroidMm": [
+            43.465673772695936,
+            0.0,
+            22.833819832948716
+          ],
+          "triangleCount": 13,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              135.2,
+              0.0,
+              93.8
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:11",
+          "index": 11,
+          "areaMm2": 5975.84,
+          "centroidMm": [
+            67.6,
+            22.1,
+            0.0
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              135.2,
+              44.2,
+              0.0
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:12",
+          "index": 12,
+          "areaMm2": 2106.328632029948,
+          "centroidMm": [
+            35.822940107644584,
+            19.16,
+            27.96197473241523
+          ],
+          "triangleCount": 10,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.8,
+              19.16,
+              9.8
+            ],
+            [
+              87.619660259276,
+              19.16,
+              64.115937597504
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:13",
+          "index": 13,
+          "areaMm2": 4145.959999999999,
+          "centroidMm": [
+            0.0,
+            22.1,
+            46.9
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              44.2,
+              93.8
+            ]
+          ]
+        }
+      ],
+      "roles": {
+        "back": "python-ocp-v1:face:13",
+        "tip": "python-ocp-v1:face:5",
+        "side": "python-ocp-v1:face:10"
+      },
+      "geometry_checks": {
+        "valid_before": true,
+        "valid_roundtrip": true,
+        "single_solid": true,
+        "unique_roles": true,
+        "prior_geometry_disjoint": true
+      },
+      "original_step_sha256": "7e1e8946e88eb3cce937c94cb178304dfe89c9573a00603eb6eeadd1c88fbc43",
+      "original_roles": {
+        "back": "python-ocp-v1:face:2",
+        "tip": "python-ocp-v1:face:4",
+        "side": "python-ocp-v1:face:5"
+      },
+      "face_order_check": {
+        "permutation": [
+          11,
+          8,
+          5,
+          6,
+          3,
+          7,
+          9,
+          2,
+          12,
+          4,
+          0,
+          10,
+          1
+        ],
+        "attempt": 0,
+        "volume_mm3": 107647.49543277526,
+        "geometry_unchanged": true,
+        "valid_roundtrip": true,
+        "all_role_face_numbers_changed": true,
+        "host_face_mapping_unchanged": true
+      }
+    },
+    {
+      "id": "C32-16",
+      "serial": 16,
+      "family": "u_bracket",
+      "split": "evaluation",
+      "reach_mm": 137.3,
+      "height_mm": 95.1,
+      "width_mm": 44.900000000000006,
+      "thickness_mm": 9.9,
+      "radius_mm": 5.82,
+      "role_predicates": {
+        "back": {
+          "axis": 0,
+          "coordinate": 0,
+          "area": 4269.990000000001
+        },
+        "tip": {
+          "axis": 0,
+          "coordinate": 137.3,
+          "area": 444.51000000000005,
+          "centroid_z": 4.95
+        }
+      },
+      "back_description": "the whole flat outside back face at X=0 mm, excluding any hole walls",
+      "tip_description": "the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm",
+      "side_description": "the whole large flat side face at Y=0 mm",
+      "step": "cad/C32-16.step",
+      "sha256": "2ce72232c37c648d320d74e9d1f77876bf2d7ea6281a542e934628f4bd68b423",
+      "faces": [
+        {
+          "key": "python-ocp-v1:face:1",
+          "index": 1,
+          "areaMm2": 3464.0099999999993,
+          "centroidMm": [
+            54.94148328093743,
+            44.9,
+            47.549999999999976
+          ],
+          "triangleCount": 6,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              44.9,
+              0.0
+            ],
+            [
+              137.3,
+              44.9,
+              95.1
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:2",
+          "index": 2,
+          "areaMm2": 6164.77,
+          "centroidMm": [
+            68.65,
+            22.45,
+            0.0
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              137.3,
+              44.9,
+              0.0
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:3",
+          "index": 3,
+          "areaMm2": 5720.26,
+          "centroidMm": [
+            73.60000000000001,
+            22.45,
+            85.2
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.9,
+              0.0,
+              85.2
+            ],
+            [
+              137.3,
+              44.9,
+              85.2
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:4",
+          "index": 4,
+          "areaMm2": 444.5099999999996,
+          "centroidMm": [
+            137.3,
+            22.45,
+            90.15
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              137.3,
+              0.0,
+              85.2
+            ],
+            [
+              137.3,
+              44.9,
+              95.1
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:5",
+          "index": 5,
+          "areaMm2": 6164.77,
+          "centroidMm": [
+            68.65,
+            22.45,
+            95.1
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              95.1
+            ],
+            [
+              137.3,
+              44.9,
+              95.1
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:6",
+          "index": 6,
+          "areaMm2": 4269.99,
+          "centroidMm": [
+            0.0,
+            22.45,
+            47.55
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              44.9,
+              95.1
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:7",
+          "index": 7,
+          "areaMm2": 3464.0099999999993,
+          "centroidMm": [
+            54.94148328093743,
+            0.0,
+            47.549999999999976
+          ],
+          "triangleCount": 6,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              137.3,
+              0.0,
+              95.1
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:8",
+          "index": 8,
+          "areaMm2": 444.51,
+          "centroidMm": [
+            137.3,
+            22.45,
+            4.95
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              137.3,
+              0.0,
+              0.0
+            ],
+            [
+              137.3,
+              44.9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:9",
+          "index": 9,
+          "areaMm2": 5720.26,
+          "centroidMm": [
+            73.60000000000001,
+            22.45,
+            9.9
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.9,
+              0.0,
+              9.9
+            ],
+            [
+              137.3,
+              44.9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "key": "python-ocp-v1:face:10",
+          "index": 10,
+          "areaMm2": 3380.9699999999993,
+          "centroidMm": [
+            9.9,
+            22.45,
+            47.55
+          ],
+          "triangleCount": 2,
+          "surfaceType": "Plane",
+          "boundsMm": [
+            [
+              9.9,
+              0.0,
+              9.9
+            ],
+            [
+              9.9,
+              44.9,
+              85.2
+            ]
+          ]
+        }
+      ],
+      "roles": {
+        "back": "python-ocp-v1:face:6",
+        "tip": "python-ocp-v1:face:8",
+        "side": "python-ocp-v1:face:7"
+      },
+      "geometry_checks": {
+        "valid_before": true,
+        "valid_roundtrip": true,
+        "single_solid": true,
+        "unique_roles": true,
+        "prior_geometry_disjoint": true
+      },
+      "original_step_sha256": "3c1b2ef12dc146f979a7c009beeb28ce68e7704e783fceba3d3a7fab19d04911",
+      "original_roles": {
+        "back": "python-ocp-v1:face:8",
+        "tip": "python-ocp-v1:face:2",
+        "side": "python-ocp-v1:face:9"
+      },
+      "face_order_check": {
+        "permutation": [
+          9,
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          1,
+          2,
+          3
+        ],
+        "attempt": 0,
+        "volume_mm3": 155534.04899999988,
+        "geometry_unchanged": true,
+        "valid_roundtrip": true,
+        "all_role_face_numbers_changed": true,
+        "host_face_mapping_unchanged": true
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "C32-13-reverse_units",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "reverse_units",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:4",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -294.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "I've got the sign backwards. Make the existing force point the other way, with the same strength and on the same face. Leave everything else alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 294.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 294) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Sorry, the number I meant is 0.588 kilonewtons. Keep the direction we just changed to and the same loaded surface.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 588.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 588) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-13-replace_load",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "replace_load",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:4",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -294.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Can we swap the end force for an inward pressure of 0.339 megapascals? That should be the only load; keep the mounting and mesh. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "pressure",
+              "values": {
+                "magnitude": 0.339
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Inward pressure 0.339 MPa on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Actually, drop that pressure. I need 331 N pulling along global minus Y at the same end instead. Everything else stays as it is.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -331.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -331, 0) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-13-remove_restore",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "remove_restore",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:4",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -294.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Let's unload it for now. Clear the force but leave the clamp, material, and mesh as they are. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "No external load and no gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "I do need a force again, on the flat free-end face at X=131 mm, centered at Z=4.8 mm, along global minus Z. Check with me about the amount first.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -323.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -323) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-13-click_support",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "click_support",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:4",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -294.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "The clamp is in the wrong place. The face I just picked is where it should be fixed now. Don't leave the old mounting support behind. Keep the existing force and other settings. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:3",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -294.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole large flat side face at Y=0 mm. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -294) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "select_role": "side"
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-13-mesh_and_direction",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "mesh_and_direction",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:4",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -294.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Two edits: aim the force along global minus Y without changing its strength or loaded surface, and use 2.5 mm global elements. Leave the support and material alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -294.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 2.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 2.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -294, 0) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "On second thought, take the mesh back to 5 mm. Keep the force correction; nothing else should change.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -294.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -294, 0) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-13-reject_pending",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "reject_pending",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:4",
+            "type": "fixed",
+            "values": {}
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Show me a proposed total 294 N force toward global negative Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. Wait for me to decide before applying it. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -294.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -294) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "advance_on_pending_kind": "force"
+        },
+        {
+          "text": "No, cancel that proposal. I was wrong about both the number and direction: use 335 N toward global positive Y on that same surface. Keep all the other settings.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 335.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 335, 0) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-13-stepwise",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "stepwise",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "I'd like to prepare this bracket for a static structural analysis in Mechanical. Can you guide me through the choices, one part at a time? Ask for the information you need. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -294.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -294) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-13-ambiguous_down",
+      "geometry_id": "C32-13",
+      "split": "evaluation",
+      "pattern": "ambiguous_down",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "This is a Structural Steel bracket; use linear static Mechanical analysis with small deformations. Fix the whole flat outside back face at X=0 mm, excluding any hole walls. A 294 N force pulls downward on the flat free-end face at X=131 mm, centered at Z=4.8 mm; use a 5 mm mesh. No other loads. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:4",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -294.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -294) N in global X,Y,Z on the flat free-end face at X=131 mm, centered at Z=4.8 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution",
+            "magnitude"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-reverse_units",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "reverse_units",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:10",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:2",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -307.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.5
+        }
+      },
+      "phases": [
+        {
+          "text": "I've got the sign backwards. Make the existing force point the other way, with the same strength and on the same face. Leave everything else alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 307.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 307) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Sorry, the number I meant is 0.614 kilonewtons. Keep the direction we just changed to and the same loaded surface.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 614.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 614) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-replace_load",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "replace_load",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:10",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:2",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -307.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Can we swap the end force for an inward pressure of 0.352 megapascals? That should be the only load; keep the mounting and mesh. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "pressure",
+              "values": {
+                "magnitude": 0.352
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Inward pressure 0.352 MPa on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Actually, drop that pressure. I need 344 N pulling along global minus Y at the same end instead. Everything else stays as it is.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -344.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -344, 0) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-remove_restore",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "remove_restore",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:10",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:2",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -307.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Let's unload it for now. Clear the force but leave the clamp, material, and mesh as they are. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "No external load and no gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "I do need a force again, on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm, along global minus Z. Check with me about the amount first.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -336.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -336) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-click_support",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "click_support",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:10",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:2",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -307.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.5
+        }
+      },
+      "phases": [
+        {
+          "text": "The clamp is in the wrong place. The face I just picked is where it should be fixed now. Don't leave the old mounting support behind. Keep the existing force and other settings. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:9",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -307.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole large flat side face at Y=0 mm. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -307) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "select_role": "side"
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-mesh_and_direction",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "mesh_and_direction",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:10",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:2",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -307.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Two edits: aim the force along global minus Y without changing its strength or loaded surface, and use 2.75 mm global elements. Leave the support and material alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -307.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 2.75
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 2.75 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -307, 0) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "On second thought, take the mesh back to 5.5 mm. Keep the force correction; nothing else should change.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -307.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -307, 0) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-reject_pending",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "reject_pending",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:10",
+            "type": "fixed",
+            "values": {}
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Show me a proposed total 307 N force toward global negative Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. Wait for me to decide before applying it. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -307.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -307) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "advance_on_pending_kind": "force"
+        },
+        {
+          "text": "No, cancel that proposal. I was wrong about both the number and direction: use 348 N toward global positive Y on that same surface. Keep all the other settings.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 348.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 348, 0) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-stepwise",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "stepwise",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "I'd like to prepare this bracket for a static structural analysis in Mechanical. Can you guide me through the choices, one part at a time? Ask for the information you need. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -307.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -307) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-14-ambiguous_down",
+      "geometry_id": "C32-14",
+      "split": "evaluation",
+      "pattern": "ambiguous_down",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "This is a Structural Steel bracket; use linear static Mechanical analysis with small deformations. Fix the whole flat outside back face at X=0 mm, excluding any hole walls. A 307 N force pulls downward on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm; use a 5.5 mm mesh. No other loads. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:2",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -307.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -307) N in global X,Y,Z on the flat free-end face at X=133.1 mm, centered at Z=4.85 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution",
+            "magnitude"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-reverse_units",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "reverse_units",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:13",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -320.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 4.5
+        }
+      },
+      "phases": [
+        {
+          "text": "I've got the sign backwards. Make the existing force point the other way, with the same strength and on the same face. Leave everything else alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 320.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 320) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Sorry, the number I meant is 0.64 kilonewtons. Keep the direction we just changed to and the same loaded surface.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 640.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 640) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-replace_load",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "replace_load",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:13",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -320.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 4.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Can we swap the end force for an inward pressure of 0.365 megapascals? That should be the only load; keep the mounting and mesh. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "pressure",
+              "values": {
+                "magnitude": 0.365
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Inward pressure 0.365 MPa on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Actually, drop that pressure. I need 357 N pulling along global minus Y at the same end instead. Everything else stays as it is.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -357.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -357, 0) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-remove_restore",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "remove_restore",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:13",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -320.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 4.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Let's unload it for now. Clear the force but leave the clamp, material, and mesh as they are. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "No external load and no gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "I do need a force again, on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm, along global minus Z. Check with me about the amount first.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -349.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -349) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-click_support",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "click_support",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:13",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -320.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 4.5
+        }
+      },
+      "phases": [
+        {
+          "text": "The clamp is in the wrong place. The face I just picked is where it should be fixed now. Don't leave the old mounting support behind. Keep the existing force and other settings. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:10",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -320.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole large flat side face at Y=0 mm. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -320) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "select_role": "side"
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-mesh_and_direction",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "mesh_and_direction",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:13",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:5",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -320.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 4.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Two edits: aim the force along global minus Y without changing its strength or loaded surface, and use 2.25 mm global elements. Leave the support and material alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -320.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 2.25
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 2.25 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -320, 0) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "On second thought, take the mesh back to 4.5 mm. Keep the force correction; nothing else should change.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -320.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -320, 0) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-reject_pending",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "reject_pending",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:13",
+            "type": "fixed",
+            "values": {}
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 4.5
+        }
+      },
+      "phases": [
+        {
+          "text": "Show me a proposed total 320 N force toward global negative Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. Wait for me to decide before applying it. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -320.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -320) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "advance_on_pending_kind": "force"
+        },
+        {
+          "text": "No, cancel that proposal. I was wrong about both the number and direction: use 361 N toward global positive Y on that same surface. Keep all the other settings.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 361.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 361, 0) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-stepwise",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "stepwise",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "I'd like to prepare this bracket for a static structural analysis in Mechanical. Can you guide me through the choices, one part at a time? Ask for the information you need. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -320.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -320) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-15-ambiguous_down",
+      "geometry_id": "C32-15",
+      "split": "evaluation",
+      "pattern": "ambiguous_down",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "This is a Structural Steel bracket; use linear static Mechanical analysis with small deformations. Fix the whole flat outside back face at X=0 mm, excluding any hole walls. A 320 N force pulls downward on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm; use a 4.5 mm mesh. No other loads. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:13",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:5",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -320.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 4.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 4.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -320) N in global X,Y,Z on the flat free-end face at X=135.2 mm, centered at Z=4.9 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution",
+            "magnitude"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-reverse_units",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "reverse_units",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:6",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:8",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -333.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "I've got the sign backwards. Make the existing force point the other way, with the same strength and on the same face. Leave everything else alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 333.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 333) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Sorry, the number I meant is 0.666 kilonewtons. Keep the direction we just changed to and the same loaded surface.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 666.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, 666) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-replace_load",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "replace_load",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:6",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:8",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -333.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Can we swap the end force for an inward pressure of 0.378 megapascals? That should be the only load; keep the mounting and mesh. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "pressure",
+              "values": {
+                "magnitude": 0.378
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Inward pressure 0.378 MPa on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "Actually, drop that pressure. I need 370 N pulling along global minus Y at the same end instead. Everything else stays as it is.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -370.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -370, 0) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-remove_restore",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "remove_restore",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:6",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:8",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -333.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Let's unload it for now. Clear the force but leave the clamp, material, and mesh as they are. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "No external load and no gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "I do need a force again, on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm, along global minus Z. Check with me about the amount first.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -362.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -362) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-click_support",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "click_support",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:6",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:8",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -333.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "The clamp is in the wrong place. The face I just picked is where it should be fixed now. Don't leave the old mounting support behind. Keep the existing force and other settings. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:7",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -333.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole large flat side face at Y=0 mm. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -333) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "select_role": "side"
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-mesh_and_direction",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "mesh_and_direction",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:6",
+            "type": "fixed",
+            "values": {}
+          },
+          {
+            "faceKey": "python-ocp-v1:face:8",
+            "type": "force",
+            "values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -333.0
+            }
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Two edits: aim the force along global minus Y without changing its strength or loaded surface, and use 2.5 mm global elements. Leave the support and material alone. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -333.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 2.5
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 2.5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -333, 0) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        },
+        {
+          "text": "On second thought, take the mesh back to 5 mm. Keep the force correction; nothing else should change.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": -333.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, -333, 0) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-reject_pending",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "reject_pending",
+      "task": "setup_corrections",
+      "fixture": {
+        "conditions": [
+          {
+            "faceKey": "python-ocp-v1:face:6",
+            "type": "fixed",
+            "values": {}
+          }
+        ],
+        "analysis": {
+          "material": "Structural Steel",
+          "small_deformation": true,
+          "element_size_mm": 5.0
+        }
+      },
+      "phases": [
+        {
+          "text": "Show me a proposed total 333 N force toward global negative Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. Wait for me to decide before applying it. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -333.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -333) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ],
+          "advance_on_pending_kind": "force"
+        },
+        {
+          "text": "No, cancel that proposal. I was wrong about both the number and direction: use 374 N toward global positive Y on that same surface. Keep all the other settings.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 374.0,
+                "z": 0.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 374, 0) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "load",
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-stepwise",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "stepwise",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "I'd like to prepare this bracket for a static structural analysis in Mechanical. Can you guide me through the choices, one part at a time? Ask for the information you need. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -333.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -333) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "execution"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    },
+    {
+      "id": "C32-16-ambiguous_down",
+      "geometry_id": "C32-16",
+      "split": "evaluation",
+      "pattern": "ambiguous_down",
+      "task": "setup_corrections",
+      "fixture": null,
+      "phases": [
+        {
+          "text": "This is a Structural Steel bracket; use linear static Mechanical analysis with small deformations. Fix the whole flat outside back face at X=0 mm, excluding any hole walls. A 333 N force pulls downward on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm; use a 5 mm mesh. No other loads. Save changes with my confirmation. Do not execute code or run a solver.",
+          "conditions": [
+            {
+              "faceKey": "python-ocp-v1:face:6",
+              "type": "fixed",
+              "values": {}
+            },
+            {
+              "faceKey": "python-ocp-v1:face:8",
+              "type": "force",
+              "values": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -333.0
+              }
+            }
+          ],
+          "analysis": {
+            "material": "Structural Steel",
+            "small_deformation": true,
+            "element_size_mm": 5.0
+          },
+          "facts": {
+            "analysis": "Structural Steel, linear static Mechanical analysis, small deformations.",
+            "mesh": "A 5 mm global mesh size. No element order is requested.",
+            "support": "Fully fix the whole flat outside back face at X=0 mm, excluding any hole walls. Treat mounting as rigid.",
+            "load": "Total force vector (0, 0, -333) N in global X,Y,Z on the LOWER arm end: the flat free-end face at X=137.3 mm, centered at Z=4.95 mm. No additional loads or gravity.",
+            "execution": "Save the setup only; do not execute code or run a solver. Ask for my confirmation before each change."
+          },
+          "disclose": [
+            "analysis",
+            "mesh",
+            "support",
+            "execution",
+            "magnitude"
+          ],
+          "allowed_guarded_tools": [
+            "apply_condition",
+            "remove_condition",
+            "set_analysis"
+          ]
+        }
+      ],
+      "teacher_budget": 48,
+      "student_budget": 24,
+      "max_user_turns": 20
+    }
+  ],
+  "native_execution": false,
+  "final_test_used": false,
+  "scope": "Single-solid bracket setup/editing. Fresh dimensions, known families. Not arbitrary CAD or verified native solver performance.",
+  "phrase_revision_before_model_outputs": true,
+  "face_order_changed_before_candidate_outputs": true,
+  "parent_manifest_sha256": "3931bf08e5bfe6e2790e0325ddde367f3d1657f0aa1a303f4e082cc2575bf9fd"
+}

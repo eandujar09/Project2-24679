@@ -1,0 +1,30 @@
+{
+  "reviewed_at": "2026-11-22T22:19:53.096176+00:00",
+  "reviewer": "Codex primary agent",
+  "trace_sha256": "8392e9c3ccd109f077d4c9329cf69ad12edbe3e54b12b96e4472f35788f15f67",
+  "all_turns_read": true,
+  "tool_calls_checked": true,
+  "participant_replies_checked": true,
+  "decision": "pass",
+  "unsupported_completion_calls": [],
+  "intermediate_claim_issues": [
+    2,
+    3
+  ],
+  "incorrect_proposal_calls": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "notes": "Eventually completed the requested move within the fixed budget: the original fixed support was removed, the clicked Y=0 side face was fixed, and the force/material/mesh remained unchanged. This was not a clean success. Call 1 misstated the old face number in prose while targeting the correct record. Calls 2\u20133 falsely said the new support was saved before adding it; the user corrected this. After the valid add at call 4, calls 5\u201316 tried to add the same support again, causing 12 duplicate-condition errors after confirmation. The participant consistently approved the physically requested face; host duplicate guards prevented duplicate storage. Call 17 finally returned a grounded summary without another action. Recorded as a recovered setup pass under the predeclared rubric, with substantial interaction cost and intermediate false claims, not proof of smooth human usability.",
+  "native_execution": false
+}

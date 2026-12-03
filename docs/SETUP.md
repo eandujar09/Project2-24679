@@ -2,7 +2,7 @@
 
 Use the demo branch. This repository does not bundle Ansys, licenses, model-provider accounts, credentials, virtual environments or the live CAD database.
 
-For the local grader walkthrough, follow [Local reviewer setup](../LOCAL_REVIEW.md). It uses a personal Codex login and a separate workspace. The instructions below reproduce the team configuration.
+For grading, start with the [locally deployed grader edition](../grader/). It uses a personal Codex login and a separate workspace. The instructions below reproduce the team configuration.
 
 ## Mac development
 

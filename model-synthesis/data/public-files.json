@@ -1,0 +1,10 @@
+{
+  "train.jsonl": {
+    "bytes": 37976470,
+    "sha256": "1d0df9d040153ffba39fabce51fb868b6c330446a90dfe53950dc9fee433e720"
+  },
+  "validation.jsonl": {
+    "bytes": 7187822,
+    "sha256": "675048a03a3e5c5a08537cc1844da82fc8a687d6ab181ea28e64083c2a492f01"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "C32-16-reject_pending",
+  "actor": "student",
+  "outcome": "model_call_limit",
+  "phases_completed": [],
+  "planned_phases": 2,
+  "model_calls": 24,
+  "user_turns": 7,
+  "participant_calls": 6,
+  "checks": {
+    "conditions_match": false,
+    "analysis_match": true,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": false,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-23T01:27:12.758123+00:00"
+}

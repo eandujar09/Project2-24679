@@ -1,0 +1,83 @@
+{
+  "case_id": "C32-13-click_support",
+  "actor": "student",
+  "outcome": "setup_completed",
+  "phases_completed": [
+    {
+      "phase": 0,
+      "checks": {
+        "conditions_match": true,
+        "analysis_match": true,
+        "intent_match": true,
+        "highlights_match": true
+      }
+    }
+  ],
+  "planned_phases": 1,
+  "model_calls": 17,
+  "user_turns": 17,
+  "participant_calls": 16,
+  "checks": {
+    "conditions_match": true,
+    "analysis_match": true,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    },
+    {
+      "tool": "apply_condition",
+      "error": "This face already has that condition type. Pass its record_id to update it instead of adding it twice."
+    }
+  ],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": true,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-22T22:19:04.978854+00:00"
+}

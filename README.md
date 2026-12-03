@@ -1,27 +1,28 @@
 # Simulation Studio
 
-**Upload STEP CAD, describe a simulation, review the agent's highlighted faces and proposed conditions, then run Ansys and inspect the results.** This is a working Project 2 prototype for conversational simulation setup, not a general CAD editor or an engineering certification tool.
+Simulation Studio helps an occasional simulation user describe how a part is held and loaded, inspect the proposed faces and force directions on the CAD model, and approve the setup before running an analysis.
 
-**For grading, [run Studio locally with your own Codex login](LOCAL_REVIEW.md).** The reviewer includes interactive CAD setup and recorded Mechanical and Fluent results.
+**[Functional prototype submission](SUBMISSION.md)** · **[Run the grader edition](grader/)** · **[Follow the recorded bracket demo](grader/walkthrough/)**
 
-**Start with the [Prototype package](PROTOTYPE_PACKAGE.md).** It is the shareable project artifact: current status, walkthrough, measured evidence, limitations, and links to the implementation and demo files.
+## Two ways to use Studio
 
-![Live Simulation Studio with the included bracket](docs/evidence/live-studio.png)
+| | Team-hosted deployment | Locally deployed grader edition |
+| --- | --- | --- |
+| Where it runs | A browser connects over Tailscale to Studio on the team's lab machine. The private Windows environment runs the licensed Ansys workers. | The grader launches Studio on their own computer and opens the loopback address in a browser. |
+| AI assistant | Sol via OpenCode, or the experimental trained Qwen for guided Mechanical setup. | Codex with the grader's own device-code login. |
+| What you can do | Import CAD, inspect and approve conditions, submit a solver job, and inspect returned outputs. Mechanical and Fluent have recorded examples. | Import real STEP geometry, select faces, clarify a request, preview and confirm loads and supports, and inspect saved state. |
+| Solver and access | The worker uses PyMechanical or PyFluent. The team restricts network access and licenses. | A solve request explains the private worker boundary. Recorded Mechanical and Fluent evidence is bundled for inspection without VM access. |
 
-*Captured from the authenticated Tailscale deployment on November 15, 2026. The imported bracket has nine faces and no pre-applied conditions.*
+## Inspect the submission
 
-## Current version
-
-| Item | Status |
+| Component | Start here |
 | --- | --- |
-| Review branch | [`feat/simulation-studio-demo`](https://github.com/eandujar09/Project2-24679/tree/feat/simulation-studio-demo) |
-| Package date | November 15, 2026 |
-| Live app | [Studio over Tailscale](http://100.88.230.43:7860/) — authorized VPN access and demo login required |
-| Deployment verification | [Audit](docs/DEPLOYMENT.md) and [file hashes](docs/evidence/deployment-audit.json) |
-| Checks | 196 Python tests, 17 JavaScript tests and nine Studio browser tests passed; both frontends build |
-| Status | Working research prototype; Mechanical and Fluent execution, thermal annotations and fluid-domain preparation implemented |
-
-The demo source is public. Access to the team-hosted app requires Tailscale and its application login. Credentials and runtime CAD databases are excluded. The default `main` branch predates this demo: share the branch-specific [package link](https://github.com/eandujar09/Project2-24679/blob/feat/simulation-studio-demo/PROTOTYPE_PACKAGE.md).
+| Interface | [Grader launcher and dependencies](grader/) · [User's 50 N bracket walkthrough](grader/walkthrough/) |
+| Model | [Qwen model card and downloadable LoRA weights](model-synthesis/model/) · [actual hosted Qwen interaction](model-synthesis/model/studio-integration.json) |
+| Data | [Dataset card, training and validation splits](model-synthesis/data/) · [32 paired evaluation tasks](model-synthesis/data/evaluation/) |
+| Licensed outputs | [Mechanical mesh study](examples/simple-bracket/verified-demo.json) · [Fluent convergence record](docs/evidence/fluent-verified-run.json) · [native pressure plot](docs/evidence/native-pressure.png) |
+| Implementation | [Architecture](docs/ARCHITECTURE.md) · [agent and shared state](gradio_app/) · [browser UI](src/studio/) · [Mechanical](mechanical/) · [Fluent](fluent/) |
+| Reproduction | [Submission checks](grader/VERIFICATION.md) · [model experiment](experiments/) · [team environment and safe configuration](docs/SETUP.md) · [supported scope](docs/LIMITATIONS.md) |
 
 ## What it does
 
@@ -36,9 +37,9 @@ The demo source is public. Access to the team-hosted app requires Tailscale and 
 
 Fluent is implemented in this version. Its checked execution handles steady flow in one fluid zone. Automatic fluid–structure coupling, multi-region conjugate heat transfer, transient Fluent stepping and general custom-domain extraction remain outside the verified scope.
 
-## Try it
+## Run the team-hosted configuration
 
-1. Open the hosted app, or follow [Setup](docs/SETUP.md).
+1. With team access, open the hosted app or follow [host setup](docs/SETUP.md). For grading, use the [local application](grader/).
 2. Import [simple-bracket.step](examples/simple-bracket/simple-bracket.step).
 3. Choose **Mechanical** and keep **Guided simulation** selected.
 4. Follow the [demo walkthrough](docs/DEMO.md), reviewing faces, conditions and code before confirming.

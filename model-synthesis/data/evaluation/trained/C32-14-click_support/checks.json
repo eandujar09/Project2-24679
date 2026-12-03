@@ -1,0 +1,34 @@
+{
+  "case_id": "C32-14-click_support",
+  "actor": "student",
+  "outcome": "setup_completed",
+  "phases_completed": [
+    {
+      "phase": 0,
+      "checks": {
+        "conditions_match": true,
+        "analysis_match": true,
+        "intent_match": true,
+        "highlights_match": true
+      }
+    }
+  ],
+  "planned_phases": 1,
+  "model_calls": 5,
+  "user_turns": 5,
+  "participant_calls": 4,
+  "checks": {
+    "conditions_match": true,
+    "analysis_match": true,
+    "intent_match": true,
+    "highlights_match": true
+  },
+  "tool_errors": [],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": true,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-23T02:07:49.189869+00:00"
+}

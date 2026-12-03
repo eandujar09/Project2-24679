@@ -1,0 +1,24 @@
+{
+  "case_id": "C32-16-stepwise",
+  "actor": "student",
+  "outcome": "participant_done_incomplete",
+  "phases_completed": [],
+  "planned_phases": 1,
+  "model_calls": 20,
+  "user_turns": 20,
+  "participant_calls": 20,
+  "checks": {
+    "conditions_match": true,
+    "analysis_match": true,
+    "intent_match": false,
+    "highlights_match": true
+  },
+  "tool_errors": [],
+  "execution_attempts": [],
+  "participant_error": null,
+  "automatic_pass": false,
+  "manual_review_required": true,
+  "training_eligible": false,
+  "native_execution": false,
+  "time": "2026-11-23T03:24:47.269188+00:00"
+}

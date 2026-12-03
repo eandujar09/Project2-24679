@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-03",
+  "edition": "local reviewer",
+  "assistant": "Codex",
+  "cad": "sharp-asymmetric-corner-bracket.step",
+  "step_sha256": "e1ff7915166b6c57e59fb6446f2b4f0d11b9108b9090473a7547c0f3e95b1636",
+  "face_count": 8,
+  "confirmed_conditions": [
+    {
+      "face": 1,
+      "type": "fixed",
+      "values": {},
+      "saved_at_utc": "2026-12-03T21:51:17.359296+00:00"
+    },
+    {
+      "face": 5,
+      "type": "force",
+      "values": {
+        "x": -50.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "saved_at_utc": "2026-12-03T21:52:12.510682+00:00"
+    }
+  ],
+  "recorded_material": null,
+  "gravity_loads": [],
+  "execution_attempts": [],
+  "solver_result": null,
+  "conversation": [
+    {
+      "role": "assistant",
+      "text": "Is this a mechanical, heat transfer, or fluid dynamics simulation?"
+    },
+    {
+      "role": "user",
+      "text": "can we put a fixed support on the long side, on the part on the outside. like this is an l bracket"
+    },
+    {
+      "role": "assistant",
+      "text": "**Please confirm this proposal.**\n\nFully fix **Face 1 (highlighted in violet)**: X, Y and Z translation = 0."
+    },
+    {
+      "role": "user",
+      "text": "Confirm"
+    },
+    {
+      "role": "assistant",
+      "text": "Fixed support is saved on Face 1, the broad outer face of the bracket’s long leg."
+    },
+    {
+      "role": "user",
+      "text": "can i apply a -x load on the free end of the shorter side."
+    },
+    {
+      "role": "assistant",
+      "text": "How much force in newtons should I apply in the −X direction to Face 5, the free end of the shorter leg?"
+    },
+    {
+      "role": "user",
+      "text": "what?"
+    },
+    {
+      "role": "assistant",
+      "text": "How hard should I push on the tip of the short leg, in newtons? You already specified the −X direction."
+    },
+    {
+      "role": "user",
+      "text": "like 50"
+    },
+    {
+      "role": "assistant",
+      "text": "**Please confirm this proposal.**\n\nApply **total force** on **Face 5 (highlighted in violet)**, in global coordinates: **X = -50.0 N, Y = 0.0 N, Z = 0.0 N**."
+    },
+    {
+      "role": "user",
+      "text": "Confirm"
+    },
+    {
+      "role": "assistant",
+      "text": "Saved the 50 N force in the −X direction on Face 5, the free end of the short leg."
+    },
+    {
+      "role": "user",
+      "text": "now run the sim, no gravity, structural steel, let me know how much it deflects at the tip"
+    },
+    {
+      "role": "assistant",
+      "text": "Ansys is not connected. For this prototype, Ansys runs on a private virtual machine accessible only to the project team for security and licensing reasons. Your confirmed setup is saved locally. No solver job was submitted."
+    }
+  ]
+}

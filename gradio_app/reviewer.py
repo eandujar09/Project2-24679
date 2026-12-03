@@ -18,6 +18,11 @@ from .reviewer_auth import FILE_STORE, ReviewerSignIn
 from .studio import STATIC, install_studio
 
 
+def reviewer_ui():
+    bundled = Path(__file__).resolve().parents[1] / 'grader' / 'ui'
+    return bundled if (bundled / 'index.html').is_file() else STATIC
+
+
 class CodexCLIModel:
     def __init__(self, sign_in):
         self.sign_in = sign_in
@@ -69,7 +74,7 @@ def build_reviewer(data_dir, model=None):
     server = FastAPI(lifespan=lifespan)
     server.add_middleware(TrustedHostMiddleware, allowed_hosts=['127.0.0.1', 'localhost', '[::1]'])
     service = ChatWorkspace(Workspace(data_dir), reviewer_mode=True)
-    install_studio(server, service, model or CodexCLIModel(sign_in), chat_connected=sign_in.connected)
+    install_studio(server, service, model or CodexCLIModel(sign_in), chat_connected=sign_in.connected, static_dir=reviewer_ui())
 
     @server.api_route('/api/studio/sessions/{sid}/codex-login', methods=['GET', 'POST'])
     def codex_login(sid: str, request: Request):
@@ -100,8 +105,8 @@ def main():
     parser.add_argument('--data-dir', type=Path,
                         default=Path.home() / 'Simulation Studio Reviewer' / 'workspace')
     args = parser.parse_args()
-    if not (STATIC / 'index.html').is_file():
-        parser.exit(1, 'Build the interface with npm ci and npm run build:studio, or use the prebuilt reviewer ZIP.\n')
+    if not (reviewer_ui() / 'index.html').is_file():
+        parser.exit(1, 'Build the interface with npm ci and npm run build:studio, or use the included grader/ui build.\n')
     uvicorn.run(build_reviewer(args.data_dir), host='127.0.0.1', port=args.port)
 
 

@@ -1,0 +1,34 @@
+{
+  "pending_proposals_checked": 545,
+  "changed_approval_decisions": [
+    {
+      "cohort": "base",
+      "case": "C32-14-replace_load",
+      "turn": 4,
+      "before": [
+        false,
+        "requested_replacement_or_removal"
+      ],
+      "after": [
+        true,
+        "requested_replacement_or_removal"
+      ],
+      "tool": "remove_condition"
+    },
+    {
+      "cohort": "base",
+      "case": "C32-16-replace_load",
+      "turn": 4,
+      "before": [
+        false,
+        "requested_replacement_or_removal"
+      ],
+      "after": [
+        true,
+        "requested_replacement_or_removal"
+      ],
+      "tool": "remove_condition"
+    }
+  ],
+  "after_sha256": "d97a5f817e85ea0e61bee9465de65d9ef831e836b4f273b6230d8974be96fd39"
+}
