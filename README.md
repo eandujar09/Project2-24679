@@ -1,96 +1,28 @@
 # Simulation Studio
 
-Simulation Studio helps an occasional simulation user describe how a part is held and loaded, inspect the proposed faces and force directions on the CAD model, and approve the setup before running an analysis.
+CMU 24-679 · Project 2 functional prototype
 
-**[Functional prototype submission](SUBMISSION.md)** · **[Run the grader edition](grader/)** · **[Follow the recorded bracket demo](grader/walkthrough/)**
+Simulation Studio lets a user describe how a CAD part is held and loaded, check the proposed conditions on the model, and confirm the setup for Ansys.
 
-## Where Studio runs
+## Interface · 25 points
 
-| | Private cloud deployment on the lab machine | Locally deployed grader edition |
-| --- | --- | --- |
-| Where it runs | A browser connects over Tailscale to Studio on the team's lab machine. The private Windows environment runs the licensed Ansys workers. | The grader launches Studio on their own computer and opens the loopback address in a browser. |
-| AI assistant | Sol via OpenCode, or the experimental trained Qwen for guided Mechanical setup. | Codex with the grader's own device-code login. |
-| What you can do | Import CAD, inspect and approve conditions, submit a solver job, and inspect returned outputs. Mechanical and Fluent have recorded examples. | Import real STEP geometry, select faces, clarify a request, preview and confirm loads and supports, and inspect saved state. |
-| Solver and access | The worker uses PyMechanical or PyFluent. The team restricts network access and licenses. | A solve request explains the private worker boundary. Recorded Mechanical and Fluent evidence is bundled for inspection without VM access. |
+1. **[Launch the local grader edition](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype/grader).** Follow the clone command for `submission/functional-prototype`, open Studio in your browser, and sign in with your own Codex account.
+2. **[Download the STEP bracket](https://github.com/eandujar09/Project2-24679/raw/refs/heads/submission/functional-prototype/grader/walkthrough/sharp-asymmetric-corner-bracket.step?download=1)** and **[try the three chat prompts](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype/grader/walkthrough)**. Confirm the highlighted support and the 50 N force arrow. Open **Simulation setup** to see the two saved conditions. [Recorded conversation and final setup](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/grader/walkthrough/session.json)
 
-## Inspect the submission
+The licensed Ansys solvers run on the team’s private lab machine. A local solve request explains that restriction and keeps your setup. These two records show runs completed on the lab machine. [Mechanical mesh study](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/examples/simple-bracket/verified-demo.json) · [Fluent convergence report](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/docs/evidence/fluent-verified-run.json)
 
-| Component | Start here |
-| --- | --- |
-| Interface | [Grader launcher and dependencies](grader/) · [User's 50 N bracket walkthrough](grader/walkthrough/) |
-| Model | [Hugging Face model card and trained LoRA weights](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [actual hosted Qwen interaction](model-synthesis/model/studio-integration.json) |
-| Data | [Hugging Face dataset, training and validation splits](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup) · [32 paired evaluation tasks](model-synthesis/data/evaluation/) |
-| Licensed outputs | [Mechanical mesh study](examples/simple-bracket/verified-demo.json) · [Fluent convergence record](docs/evidence/fluent-verified-run.json) · [native pressure plot](docs/evidence/native-pressure.png) |
-| Implementation | [Architecture](docs/ARCHITECTURE.md) · [agent and shared state](gradio_app/) · [browser UI](src/studio/) · [Mechanical](mechanical/) · [Fluent](fluent/) |
-| Reproduction | [Submission checks](grader/VERIFICATION.md) · [model experiment](experiments/) · [team environment and safe configuration](docs/SETUP.md) · [supported scope](docs/LIMITATIONS.md) |
+## Models · 30 points
 
-## What it does
+We fine-tuned Qwen3-4B-Instruct-2507 with LoRA on reviewed Sol replies and tool calls. It completed 17 of 32 held-out setups, compared with 5 for original Qwen. In the hosted Studio session, it saved a fixed support but guessed what “downward” meant.
 
-- Preserves identities for complete original CAD faces and maps viewport clicks to those faces.
-- Shares selection, highlights, proposals, confirmed setup and results between viewer and agent.
-- Previews support glyphs, force vectors and thermal/fluid conditions before Guided-mode approval.
-- Lets the model choose tools, ask questions, generate analysis Python and respond to real errors/results.
-- Runs PyMechanical or PyFluent in fresh, bounded jobs on the Windows Ansys host.
-- Offers optional viewport screenshots and pixel-to-face picking independently of assistant mode.
-- Constructs confirmed box/cylinder fluid domains with OpenCascade, including obstacle subtraction.
-- Exports Mechanical setup/result files, Fluent case/data, and source/log/result archives.
+[Hugging Face model card, weights and loading example](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [Qwen working inside Studio](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/model-synthesis/model/studio-integration.json) · [Paired tests and error reviews](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype/model-synthesis/data/evaluation)
 
-Fluent is implemented in this version. Its checked execution handles steady flow in one fluid zone. Automatic fluid–structure coupling, multi-region conjugate heat transfer, transient Fluent stepping and general custom-domain extraction remain outside the verified scope.
+## Data · 25 points
 
-## Run the team-hosted configuration
+We generated bracket CAD and synthetic setup conversations. Training used 1,683 assistant turns. We reserved 306 turns for validation and used 64 of them to select the checkpoint. Both models ran the same 32 test tasks on four unseen brackets. The dataset card explains generation, review, coverage and terms for course use.
 
-1. With team access, open the hosted app or follow [host setup](docs/SETUP.md). For grading, use the [local application](grader/).
-2. Import [simple-bracket.step](examples/simple-bracket/simple-bracket.step).
-3. Choose **Mechanical** and keep **Guided simulation** selected.
-4. Follow the [demo walkthrough](docs/DEMO.md), reviewing faces, conditions and code before confirming.
-5. Inspect measured outputs, plots, generated Python and exports.
+[Hugging Face dataset and browsable splits](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup) · [Example input and target response](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/example-turn.json) · [Split and overlap checks](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/split-audit.json)
 
-For a configured Mac checkout with Python 3.12 and Node.js installed:
+## Supporting infrastructure and documentation · 20 points
 
-```sh
-./scripts/setup-mac.sh
-.venv-gradio/bin/python scripts/run_mac.py
-```
-
-Open `http://127.0.0.1:7860/` on that Mac. The OpenCode/model connection and licensed Ansys environments are separate prerequisites. `npm run dev` starts the older annotation-only viewer, not the chatbot application.
-
-## Documentation
-
-| Document | Purpose |
-| --- | --- |
-| [Submission index](SUBMISSION.md) | Canvas-ready links to the GUI, model, data and source |
-| [Hosted prototype record](PROTOTYPE_PACKAGE.md) | Historical measurements and solver evidence |
-| [Demo guide](docs/DEMO.md) | CAD, prompts, expected behavior, exports and recovery |
-| [Setup](docs/SETUP.md) | Reproduce environments and configure private connections |
-| [Architecture and tools](docs/ARCHITECTURE.md) | Agent loop, state, tool branches and solver boundaries |
-| [Verification](docs/VERIFICATION.md) | Fresh tests versus historical live-solver evidence |
-| [Deployment audit](docs/DEPLOYMENT.md) | Reconciliation with the running host |
-| [Limits and next work](docs/LIMITATIONS.md) | Supported scope and failure behavior |
-| [Chat/MCP reference](gradio_app/README.md) | Resources, state and Mechanical execution |
-| [Fluent runtime](fluent/README.md) | Authored-code contract, mapping and convergence |
-| [Thermal and fluid domains](HEAT_TRANSFER_AND_DOMAINS.md) | Units, geometry preparation and choice cards |
-| [Fluent API discovery](FLUENT_MCP.md) | Official MCP inspection, separate from execution |
-| [Optional native renderer](integrations/fluent_post/README.md) | Isolated postprocessing adapter and dependency |
-| [Windows hosting](VM_HOSTING.md) / [Mac transport](MAC_REMOTE_SETUP.md) | Operational details |
-| [Legacy viewer](docs/LEGACY_VIEWER.md) / [preset solver](mechanical/README.md) | Earlier entry points |
-
-## Source map
-
-```text
-src/studio/           React application and chat/viewport layout
-src/viewer/           Three.js picking, highlights and condition graphics
-gradio_app/           CAD processing, workspace, chat, HTTP and MCP
-mechanical/          PyMechanical runtime, mapping, transport and recovery
-fluent/              PyFluent runtime, mapping, inspections and results
-integrations/        Optional native Fluent graphics adapter
-scripts/             Setup, launch, deployment and worker entry points
-examples/            Original bracket CAD and analysis examples
-tests/               Python, JavaScript, browser and licensed tests
-docs/                Review documentation and recorded evidence
-```
-
-## Attribution and AI assistance
-
-The frontend adapts MIT-licensed components, tokens and icons from [Zoo Design Studio](https://github.com/KittyCAD/modeling-app), pinned to `d01b321d5540cbcc59d8d7941cfb6056bbe1c91b`. [Provenance](src/studio/vendor/zoo/PROVENANCE.json), the [MIT notice](src/studio/vendor/zoo/LICENSE) and [Inter license](src/studio/vendor/zoo/fonts/LICENSE.txt) are retained. Zoo's CAD engine and editing state machines are not integrated.
-
-Codex assisted with implementation, tests, deployment reconciliation and technical documentation. The in-app model generates analysis code; exact executed source is retained in job artifacts. This package documents the technical artifact; it does not replace independently written coursework.
+[Prototype source code](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype) · [Grader dependencies](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/requirements-reviewer.txt) · [Host setup and configuration](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/docs/SETUP.md) · [Reproduce the fine-tuning experiment](https://github.com/eandujar09/Project2-24679/tree/submission/functional-prototype/experiments) · [Run the package checks](https://github.com/eandujar09/Project2-24679/blob/submission/functional-prototype/grader/VERIFICATION.md)
