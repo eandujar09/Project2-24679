@@ -2,7 +2,7 @@
 
 **How far does the steel bracket’s short tip move when you push it with 50 N?** The long leg is secured to a rigid base. You’ll load the short upright, approve the setup, and request a static structural solve.
 
-[Launch Studio](../#start-the-gui) · [Download the STEP bracket](https://github.com/eandujar09/Project2-24679/raw/refs/heads/submission/functional-prototype/grader/walkthrough/sharp-asymmetric-corner-bracket.step?download=1)
+[Launch Studio](../#start-the-gui) · [Download the STEP bracket](https://github.com/eandujar09/Project2-24679/raw/refs/heads/main/grader/walkthrough/sharp-asymmetric-corner-bracket.step?download=1)
 
 Click **Import CAD** at the upper right. Select `grader/walkthrough/sharp-asymmetric-corner-bracket.step` from the clone (or the same file in Downloads), then click **Open**. Look for a long base and a short upright, with square edges and no holes. In the chat, keep **Guided simulation** selected and choose **Mechanical** if asked.
 

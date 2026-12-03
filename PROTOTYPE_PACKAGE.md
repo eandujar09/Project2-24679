@@ -95,7 +95,7 @@ A major unresolved issue is whether a plausible, converged setup represents the 
 
 ## Review and access
 
-- **GitHub:** the demo source is public. Default `main` predates the demo.
+- **GitHub:** the public `main` branch includes the demo and the [grader edition](grader/).
 - **Live app:** the host must be awake and running Studio; reviewers need authorized Tailscale access and the demo login separately. `127.0.0.1` refers to their own device, not the shared demo.
 - **Without VPN/Ansys:** inspect this document, source, screenshots and outputs, download the bracket, and run unlicensed checks or the synthetic UI fixture in [Setup](docs/SETUP.md).
 - **Offline:** a source archive of this branch contains the document, figures, code and examples. It excludes credentials, installed environments, Ansys and live CAD databases. Real solver runs need the documented external software and licenses.

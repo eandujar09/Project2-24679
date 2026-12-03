@@ -1,6 +1,6 @@
 # Setup and reproduction
 
-Use the demo branch. This repository does not bundle Ansys, licenses, model-provider accounts, credentials, virtual environments or the live CAD database.
+Use the default `main` branch for the functional prototype. This repository does not bundle Ansys, licenses, model-provider accounts, credentials, virtual environments or the live CAD database.
 
 For grading, start with the [locally deployed grader edition](../grader/). It uses a personal Codex login and a separate workspace. The instructions below reproduce the team configuration.
 
@@ -9,7 +9,7 @@ For grading, start with the [locally deployed grader edition](../grader/). It us
 Prerequisites: Git, Python 3.12, and Node.js 20.19+ or 22.12+ (Node 24 also works). Use Python 3.12 for the documented Studio setup. The solver can use its own compatible Python on Windows.
 
 ```sh
-git clone --branch feat/simulation-studio-demo https://github.com/eandujar09/Project2-24679.git
+git clone https://github.com/eandujar09/Project2-24679.git
 cd Project2-24679
 ./scripts/setup-mac.sh
 cp config/local.example.json .env.local.json

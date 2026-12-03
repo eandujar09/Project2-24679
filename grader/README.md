@@ -4,15 +4,15 @@
 
 ![Studio after import. The bracket’s long base extends to the right, the short leg stands upright, and Import CAD is at the upper right.](walkthrough/imported-bracket.png)
 
-**The part** is `sharp-asymmetric-corner-bracket.step`, a single solid with a sharp 90° bend, flat faces and no holes. The base is 203.2 mm long and the upright is 101.6 mm high. The full underside of the base is the mounting surface. The narrow **top end** of the upright is where you’ll push. [Download the exact STEP file](https://github.com/eandujar09/Project2-24679/raw/refs/heads/submission/functional-prototype/grader/walkthrough/sharp-asymmetric-corner-bracket.step?download=1)
+**The part** is `sharp-asymmetric-corner-bracket.step`, a single solid with a sharp 90° bend, flat faces and no holes. The base is 203.2 mm long and the upright is 101.6 mm high. The full underside of the base is the mounting surface. The narrow **top end** of the upright is where you’ll push. [Download the exact STEP file](https://github.com/eandujar09/Project2-24679/raw/refs/heads/main/grader/walkthrough/sharp-asymmetric-corner-bracket.step?download=1)
 
 ## Start the GUI
 
 1. Install [Git](https://git-scm.com/downloads), [uv](https://docs.astral.sh/uv/getting-started/installation/) and the [OpenAI Codex CLI](https://developers.openai.com/codex/cli/). Local chat requires internet access and a Codex-enabled account. The first launch downloads Python 3.12 and the [grader dependencies](../requirements-reviewer.txt).
-2. In Terminal or PowerShell, clone the submission branch and start Studio from the repository root. Keep the terminal open while you use the app.
+2. In Terminal or PowerShell, clone the repository and start Studio from the repository root. Keep the terminal open while you use the app.
 
    ```sh
-   git clone --branch submission/functional-prototype --single-branch https://github.com/eandujar09/Project2-24679.git
+   git clone https://github.com/eandujar09/Project2-24679.git
    cd Project2-24679
    uv run --no-project --python 3.12 --with-requirements requirements-reviewer.txt -m grader
    ```
