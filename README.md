@@ -4,25 +4,25 @@ CMU 24-679 · Project 2 functional prototype
 
 Simulation Studio lets a user describe how a CAD part is held and loaded, check the proposed conditions on the model, and confirm the setup for Ansys.
 
-## Interface · 25 points
+## Interface
 
 1. **[Launch the local grader edition](https://github.com/eandujar09/Project2-24679/tree/main/grader).** Clone the repository using the linked instructions, open Studio in your browser, and sign in with your own Codex account.
 2. **[Download the L-bracket STEP file](https://github.com/eandujar09/Project2-24679/raw/refs/heads/main/grader/walkthrough/sharp-asymmetric-corner-bracket.step?download=1)**. Click **Import CAD** and open `sharp-asymmetric-corner-bracket.step`. **[Follow the illustrated chat walkthrough](https://github.com/eandujar09/Project2-24679/tree/main/grader/walkthrough)** to fix the long leg, push the short tip with 50 N, and ask Ansys Mechanical how far the tip moves. [Recorded chat and saved setup](https://github.com/eandujar09/Project2-24679/blob/main/grader/walkthrough/session.json)
 
 The licensed Ansys solvers run on the team’s private lab machine. A local solve request explains that restriction and keeps your setup. These two records show runs completed on the lab machine. [Mechanical mesh study](https://github.com/eandujar09/Project2-24679/blob/main/examples/simple-bracket/verified-demo.json) · [Fluent convergence report](https://github.com/eandujar09/Project2-24679/blob/main/docs/evidence/fluent-verified-run.json)
 
-## Models · 30 points
+## Models
 
 We fine-tuned Qwen3-4B-Instruct-2507 with LoRA on reviewed Sol replies and tool calls. It completed 17 of 32 held-out setups, compared with 5 for original Qwen. In the hosted Studio session, it saved a fixed support but guessed what “downward” meant.
 
 [Hugging Face model card, weights and loading example](https://huggingface.co/cmuchancel/simulation-studio-qwen3-4b-mechanical-lora) · [Qwen working inside Studio](https://github.com/eandujar09/Project2-24679/blob/main/model-synthesis/model/studio-integration.json) · [Paired tests and error reviews](https://github.com/eandujar09/Project2-24679/tree/main/model-synthesis/data/evaluation)
 
-## Data · 25 points
+## Data
 
 We generated bracket CAD and synthetic setup conversations. Training used 1,683 assistant turns. We reserved 306 turns for validation and used 64 of them to select the checkpoint. Both models ran the same 32 test tasks on four unseen brackets. The dataset card explains generation, review, coverage and terms for course use.
 
 [Hugging Face dataset and browsable splits](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup) · [Example input and target response](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/example-turn.json) · [Split and overlap checks](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/split-audit.json)
 
-## Supporting infrastructure and documentation · 20 points
+## Supporting infrastructure and documentation
 
 [Prototype source code](https://github.com/eandujar09/Project2-24679/tree/main) · [Grader dependencies](https://github.com/eandujar09/Project2-24679/blob/main/requirements-reviewer.txt) · [Host setup and configuration](https://github.com/eandujar09/Project2-24679/blob/main/docs/SETUP.md) · [Reproduce the fine-tuning experiment](https://github.com/eandujar09/Project2-24679/tree/main/experiments) · [Run the package checks](https://github.com/eandujar09/Project2-24679/blob/main/grader/VERIFICATION.md)
