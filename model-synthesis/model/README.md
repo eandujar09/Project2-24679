@@ -20,12 +20,22 @@ The base is [Qwen/Qwen3-4B-Instruct-2507 at cdbee75](https://huggingface.co/Qwen
 
 ## Evaluation and errors
 
-On the same 32 held-out multi-turn tasks, original Qwen completed **5/32** and fine-tuned Qwen completed **17/32**. Each task had a simulated participant and expected saved setup states. A passing conversation could contain a corrected mistake. In a post-hoc review, seven of the trained passes were clean. Trained Qwen completed all four force-reversal/unit-conversion cases, but only one of four ambiguous-down cases and one of four remove-and-restore cases. [Paired reviews and transcripts](../data/evaluation/)
+On the same 32 held-out multi-turn tasks, original Qwen completed **5/32** and fine-tuned Qwen completed **17/32**. Only seven of the 17 trained passes were rated clean in the follow-up review. The comparison used the training runtime and did not include Sol. [Paired reviews and transcripts](../data/evaluation/)
 
-These scores compare original and fine-tuned Qwen using the training runtime. They measure setup completion on four unseen bracket geometries. They do not measure stress accuracy, physical correctness, or relative performance against Sol.
+## Intended use, scope, and limitations
+
+Use the adapter in Studio’s guided Ansys Mechanical workflow to help a user set up a linear static analysis on a single solid bracket. It reads text, CAD face descriptors, the current face selection, and saved conditions. It can propose a fixed support, edit a force or pressure, or ask for a missing setting. The user reviews the highlighted face, load direction, magnitude, and units before confirming. Screenshot interpretation, autonomous operation, Fluent, and thermal analysis are outside its trained scope.
+
+**Geometry coverage.** The dataset contains filleted L, perforated L, gusseted L, and U brackets. Each family contributed one previously unseen part to the test, with eight interaction patterns per part. The results cover variations within these families. Performance on unfamiliar part shapes, multi-part assemblies, contact, and nonlinear analysis remains untested. [Dataset and split details](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup)
+
+**What failed in held-out conversations**
+
+- **Missing direction.** Qwen completed all four tasks that asked it to reverse an existing force and convert its units. It completed only one of four when the user described the force as “downward.” Even in that pass, the simulated user eventually supplied the global −Z vector. Qwen never asked which axis “down” meant. [Ambiguous-direction review](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/evaluation/trained/C32-13-ambiguous_down/review.json)
+- **Restoring a removed load.** Qwen completed one of four tasks that removed and restored a force. In one failed case, the user supplied the new magnitude of 323 N and repeatedly identified the free end. Qwen kept selecting the bottom face. Studio’s confirmation step kept the rejected load out of the saved setup. [Load-restoration review](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/evaluation/trained/C32-13-remove_restore/review.json)
+- **Following a setup through several turns.** Qwen completed one of four step-by-step setups. In a separate rejection task, it described the requested force as proposed across 20 replies without calling the proposal tool. The user had nothing to confirm. Check the preview and the saved conditions when acting on a chat reply. [Step-by-step review](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/evaluation/trained/C32-16-stepwise/review.json) · [Missing tool call](https://huggingface.co/datasets/cmuchancel/simulation-studio-mechanical-setup/blob/main/evaluation/trained/C32-13-reject_pending/review.json)
+
+**What the score measures.** The tests used simulated users and checked the saved setup. A conversation could pass after a correction. No native solver ran in these tests, so stress accuracy, mesh convergence, physical validity, and usability with real engineers remain unverified by this benchmark.
 
 ## How it worked in Studio
 
 The team merged the adapter into the base and quantized it to Q4_K_M for the lab machine. Studio identifies the expected model and tokenizer, sends the current state to a loopback Ollama service, and routes the returned decision through the shared approval and tool code. The 32-task benchmark used the training runtime. The quantized deployment has not been separately benchmarked on those tasks. [Implementation](../../gradio_app/qwen_model.py) · [Deployment identity](deployment.json) · [Host configuration](../../docs/TRAINED_QWEN.md)
-
-Use this model for supervised trials of guided Mechanical setup. Vision, Fluent and thermal setup are outside its trained scope. A qualified user should review geometry, loads, constraints and interpretation before relying on an analysis.
